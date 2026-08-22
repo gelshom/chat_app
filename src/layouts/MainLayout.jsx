@@ -1,0 +1,1 @@
+import {Outlet} from 'react-router-dom';import Sidebar from '../components/sidebar/Sidebar';export default function MainLayout(){return <main className="flex h-screen overflow-hidden"><div className="hidden md:block"><Sidebar/></div><section className="min-w-0 flex-1 overflow-y-auto"><Outlet/></section></main>}

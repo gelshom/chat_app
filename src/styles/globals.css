@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base { * { @apply border-slate-200 dark:border-white/10; } body { @apply min-h-screen bg-[#f8f8ff] font-sans text-slate-800 antialiased dark:bg-[#111020] dark:text-slate-100; } button,input,textarea { font: inherit; } }
+@layer components { .card { @apply rounded-3xl border border-white/70 bg-white/80 shadow-sm backdrop-blur-xl dark:border-white/10 dark:bg-[#1c1a32]/85; } .icon-btn { @apply grid h-10 w-10 place-items-center rounded-xl text-slate-500 transition hover:bg-slate-100 hover:text-brand dark:text-slate-400 dark:hover:bg-white/10; } .field { @apply w-full rounded-xl border bg-white px-4 py-3 outline-none transition placeholder:text-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/10 dark:bg-white/5; } .nav-link { @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-slate-500 transition hover:bg-brand/10 hover:text-brand dark:text-slate-400; } .nav-link.active { @apply bg-gradient-to-r from-brand/15 to-violet-500/10 text-brand; } }
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:20px}.dark ::-webkit-scrollbar-thumb{background:#45415e}

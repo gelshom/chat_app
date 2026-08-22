@@ -1,0 +1,4 @@
+[chatapp-server] listening on http://localhost:4000
+[chatapp-server] API root:   http://localhost:4000/api
+[chatapp-server] Health:     http://localhost:4000/health
+[chatapp-server] Socket.IO:  ws://localhost:4000

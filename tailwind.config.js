@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html','./src/**/*.{js,jsx}'], darkMode: 'class', theme: { extend: { colors: { ink:'#15132c', brand:'#6558f5' }, boxShadow: { glow:'0 20px 60px rgba(94, 78, 235, .18)' }, animation:{'float':'float 5s ease-in-out infinite','fade-up':'fadeUp .45s ease-out both'} }, keyframes:{float:{'0%,100%':{transform:'translateY(0)'},'50%':{transform:'translateY(-12px)'}},fadeUp:{from:{opacity:0,transform:'translateY(12px)'},to:{opacity:1,transform:'translateY(0)'}} } }, plugins: [] };

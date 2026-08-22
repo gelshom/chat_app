@@ -1,0 +1,3006 @@
+{
+  "users": [
+    {
+      "uid": "u-alex",
+      "username": "alexmorgan",
+      "displayName": "Alex Morgan",
+      "email": "alex@chatapp.dev",
+      "phone": null,
+      "password": null,
+      "photoURL": "",
+      "bio": "Designer and builder.",
+      "isOnline": true,
+      "lastSeen": "2026-08-21T14:48:37.658Z",
+      "createdAt": "2026-08-21T14:48:37.693Z",
+      "emailVerified": false
+    },
+    {
+      "uid": "u-mia",
+      "username": "miarodriguez",
+      "displayName": "Mia Rodriguez",
+      "email": "mia@example.dev",
+      "password": null,
+      "photoURL": "",
+      "bio": "Product designer",
+      "isOnline": true,
+      "lastSeen": "2026-08-21T14:48:37.693Z",
+      "createdAt": "2026-08-21T14:48:37.693Z",
+      "emailVerified": false
+    },
+    {
+      "uid": "u-sam",
+      "username": "samlee",
+      "displayName": "Samuel Lee",
+      "email": "sam@example.dev",
+      "password": null,
+      "photoURL": "",
+      "bio": "Photographer",
+      "isOnline": true,
+      "lastSeen": "2026-08-21T14:48:37.693Z",
+      "createdAt": "2026-08-21T14:48:37.693Z",
+      "emailVerified": false
+    },
+    {
+      "uid": "u-8647c6cf-454f-4dd2-8cc5-483a3e17cfed",
+      "username": "testuser",
+      "displayName": "testuser",
+      "email": "test@example.com",
+      "phone": null,
+      "password": "$2a$10$OeF.dQbR7pywGNSnT4GRpeYzn/alq8oS.ctUkFVBpgldbVeU0J.9K",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-21T14:49:25.644Z",
+      "createdAt": "2026-08-21T14:48:37.978Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+      "username": "smoke1787388960964",
+      "displayName": "Smoke Tester",
+      "email": "smoke1787388960962@test.dev",
+      "phone": null,
+      "password": "$2a$10$dYxCnPW5mLegK8vsKGJZfuVINoPNFauSwnhy1s6H6fdRqgl.GLC4.",
+      "photoURL": "",
+      "bio": "I run smoke tests.",
+      "isOnline": false,
+      "lastSeen": "2026-08-22T08:56:02.029Z",
+      "createdAt": "2026-08-22T08:56:01.145Z",
+      "emailVerified": false,
+      "role": "user",
+      "twoFA": null
+    },
+    {
+      "uid": "u-02588dc1-2411-47da-a796-295fef4e72ab",
+      "username": "dbg1787389488148",
+      "displayName": "dbg1787389488148",
+      "email": "dbg1787389488147@test.dev",
+      "phone": null,
+      "password": "$2a$10$fk9HYnjO/NqNlAXw9PdnxuCkthaRx4fDaQl7lqRdUr.9MbHb00hM.",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T09:04:48.462Z",
+      "createdAt": "2026-08-22T09:04:48.491Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+      "username": "smoke1787390482471",
+      "displayName": "Smoke Tester",
+      "email": "smoke1787390482469@test.dev",
+      "phone": null,
+      "password": "$2a$10$OZVjacEQRZKdWc/mIyrxeuyVQCI3GAFAwMRWO9Wx.RwddZHPT08le",
+      "photoURL": "",
+      "bio": "I run smoke tests.",
+      "isOnline": false,
+      "lastSeen": "2026-08-22T09:21:24.902Z",
+      "createdAt": "2026-08-22T09:21:22.731Z",
+      "emailVerified": false,
+      "role": "user",
+      "twoFA": null
+    },
+    {
+      "uid": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+      "username": "smoke1787390677161",
+      "displayName": "Smoke Tester",
+      "email": "smoke1787390677161@test.dev",
+      "phone": null,
+      "password": "$2a$10$lCuUhbk3H46Q/eV77VPgbuLCnsooUUhbe5T0abcWvtboSeSV6kOve",
+      "photoURL": "",
+      "bio": "I run smoke tests.",
+      "isOnline": false,
+      "lastSeen": "2026-08-22T09:24:38.671Z",
+      "createdAt": "2026-08-22T09:24:37.404Z",
+      "emailVerified": false,
+      "role": "user",
+      "twoFA": null
+    },
+    {
+      "uid": "u-c37972cd-1c68-4690-96b8-86311f9fbbc7",
+      "username": "demouser1787391181998",
+      "displayName": "demouser1787391181998",
+      "email": "demo1787391181965@demo.dev",
+      "phone": null,
+      "password": "$2a$10$53MMptHgz89ao60YFCUDBeCWLosIq3CNQk0bIk1VkFPE6DWuYrU8S",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T09:33:04.312Z",
+      "createdAt": "2026-08-22T09:33:04.312Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-5fb48fec-8555-4b44-80b2-f02c9a26a7c0",
+      "username": "demouser1787391214954",
+      "displayName": "demouser1787391214954",
+      "email": "demo1787391214954@demo.dev",
+      "phone": null,
+      "password": "$2a$10$NEKGNbLJsIjOW5o2xA0eBuRe9fNhR.pzexcFZqfPo2W.ObPB9MwA6",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T09:33:39.733Z",
+      "createdAt": "2026-08-22T09:33:39.733Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-ff68282b-a287-44ea-9546-e45b9908a7f1",
+      "username": "demouser1787391475484",
+      "displayName": "demouser1787391475484",
+      "email": "demo1787391475484@demo.dev",
+      "phone": null,
+      "password": "$2a$10$LGmx9zySFu8SbCuSu1rMUOK1bVAgl7nqPkLeYTfy/PVVQcSAYSYs2",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T09:37:56.264Z",
+      "createdAt": "2026-08-22T09:37:56.264Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+      "username": "smoke1787391740942",
+      "displayName": "Smoke Tester",
+      "email": "smoke1787391740939@test.dev",
+      "phone": null,
+      "password": "$2a$10$ichNo3VOsOqkns5QS.Yu7.U2rQ58gRlyzekGllZBLNhZIgr9.r7fC",
+      "photoURL": "",
+      "bio": "I run smoke tests.",
+      "isOnline": false,
+      "lastSeen": "2026-08-22T09:42:24.736Z",
+      "createdAt": "2026-08-22T09:42:21.384Z",
+      "emailVerified": false,
+      "role": "user",
+      "twoFA": null
+    },
+    {
+      "uid": "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c",
+      "username": "chk1787397821701",
+      "displayName": "chk1787397821701",
+      "email": "chk1787397821701@test.dev",
+      "phone": null,
+      "password": "$2a$10$3oPVuRuDcpugcamsLIfC4eeJnSoNLKsp/.o2SNtzua0JvY918tB2a",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T11:23:41.942Z",
+      "createdAt": "2026-08-22T11:23:41.942Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-ff450478-346a-4e55-9502-6fad76315e1d",
+      "username": "run1787399279772",
+      "displayName": "run1787399279772",
+      "email": "run1787399279772@test.dev",
+      "phone": null,
+      "password": "$2a$10$6rGXQMH/W/wRVU4m5nZBDu.egmG.eTs3t5DdOyA0DREXP5qPsjKiq",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T11:48:00.074Z",
+      "createdAt": "2026-08-22T11:48:00.074Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-ca406df9-c890-478f-a3f5-63a149c3902f",
+      "username": "run1787399505095",
+      "displayName": "run1787399505095",
+      "email": "run1787399505095@test.dev",
+      "phone": null,
+      "password": "$2a$10$BW4AFwG87G1T2vS9JGMN9O9dB3.RzmpQGTJyBItbl/8munsJx2FqS",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T11:51:45.417Z",
+      "createdAt": "2026-08-22T11:51:45.417Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "username": "amani",
+      "displayName": "amani",
+      "email": "amani@gmail.com",
+      "phone": null,
+      "password": "$2a$10$UxXNpRaA2yztbrvT3NIJR.wvQ4E5xJC9x8TRfgvjYQ32O/bks39Wi",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": false,
+      "lastSeen": "2026-08-22T18:25:49.847Z",
+      "createdAt": "2026-08-22T14:21:08.632Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "username": "keza",
+      "displayName": "keza",
+      "email": "amanigershom@gmail.com",
+      "phone": null,
+      "password": "$2a$10$cN/sjf6juJTuYp7YrLsqQ.u9LeN2smKARhdoyGlQ0tJaqbMY3OY4W",
+      "photoURL": "blob:http://localhost:4000/a8891d7c-6be6-43b2-8241-bda58469257e",
+      "bio": "dasjksad",
+      "isOnline": false,
+      "lastSeen": "2026-08-22T18:40:08.900Z",
+      "createdAt": "2026-08-22T14:21:58.960Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-1e461957-693c-407e-9b8d-d97f930345c2",
+      "username": "alice",
+      "displayName": "alice",
+      "email": "alice@test.com",
+      "phone": null,
+      "password": "$2a$10$vHnByTRS16Wjsq..B6clN.KAh6rwsyEkTsRr3eJbyzkC/E/1dM3Be",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T14:44:33.500Z",
+      "createdAt": "2026-08-22T14:44:33.501Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-96db7e8d-2365-47e6-86bd-6d5b0ac4a8ba",
+      "username": "bob",
+      "displayName": "bob",
+      "email": "bob@test.com",
+      "phone": null,
+      "password": "$2a$10$/.qE/8g8T.nCc8MOJRcgLe21mI4hNtkz/qoSQRs/5Lg14v.LJIAn6",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T14:48:53.663Z",
+      "createdAt": "2026-08-22T14:48:53.663Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-3edd57c6-c4b8-49c7-b3bd-0b6df29ab91d",
+      "username": "user-1787411297750",
+      "displayName": "user-1787411297750",
+      "email": "user-1787411297750@example.com",
+      "phone": null,
+      "password": "$2a$10$H0jnWXiylUhd4x1Gz7bht.0T.lqXSNOwuqcsltUNXcNJx2i7zyvUK",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T15:08:18.427Z",
+      "createdAt": "2026-08-22T15:08:18.427Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "username": "alice-feaa872d",
+      "displayName": "alice-feaa872d",
+      "email": "alice-feaa872d@test.com",
+      "phone": null,
+      "password": "$2a$10$bKgQshM5.I4aCcqAeoixoOt2C4q.kntJQ.H4GtprCyLREjE8QQnbW",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T15:12:24.633Z",
+      "createdAt": "2026-08-22T15:12:24.634Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-5575930d-3e36-435c-9534-954c60239ef1",
+      "username": "bob-feaa872d",
+      "displayName": "bob-feaa872d",
+      "email": "bob-feaa872d@test.com",
+      "phone": null,
+      "password": "$2a$10$pB.C7VFMtOOI2Lv3w8JikOZAbnOl1BbqseLeA8InPOLumdU/i1j9W",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T15:12:24.980Z",
+      "createdAt": "2026-08-22T15:12:24.981Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8",
+      "username": "yvette",
+      "displayName": "yvette",
+      "email": "gershom@gmail.com",
+      "phone": null,
+      "password": "$2a$10$GoIEc1C3vVxIhCB45b7edOZFt.YhlNN1nyVQqzVoBgYQ8gXWQGsBW",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T15:16:23.683Z",
+      "createdAt": "2026-08-22T15:16:23.683Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-6b777bfc-ce17-4c12-aebd-c12d0acc2e1f",
+      "username": "testuser-1787415251397",
+      "displayName": "testuser-1787415251397",
+      "email": "test-1787415251396@example.com",
+      "phone": null,
+      "password": "$2a$10$WQpuBqO.MSVl9jnoq5onS.AmVIeHmOmZW3rq4hIQEWRQyppZoczEq",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T16:14:11.605Z",
+      "createdAt": "2026-08-22T16:14:11.605Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-0aa6aadb-8d8f-47d4-90fe-4abe745c41c9",
+      "username": "u-1787416357612",
+      "displayName": "u-1787416357612",
+      "email": "u-1787416357612@t.com",
+      "phone": null,
+      "password": "$2a$10$TPS095k91DElY5OYJ.3I5.ji8LuITfr.e0Dj2lHFf9sXsPxfNcKBG",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T16:32:37.777Z",
+      "createdAt": "2026-08-22T16:32:37.777Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-2cfccf78-44e7-4241-a59d-4483f484b42d",
+      "username": "a1787416473079",
+      "displayName": "a1787416473079",
+      "email": "a1787416473079@t.com",
+      "phone": null,
+      "password": "$2a$10$bOxktifb2YKPv9LwdCuSzOX8YH15qapzlccUv34O4XACJ1uvrN7M6",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T16:34:33.217Z",
+      "createdAt": "2026-08-22T16:34:33.217Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-5e7dafb7-d509-4ffc-9886-14b103f5b1a6",
+      "username": "a1787416548393",
+      "displayName": "a1787416548393",
+      "email": "a1787416548393@t.com",
+      "phone": null,
+      "password": "$2a$10$mDGOc5sD0zO0hJw6ef.qhec6o.oOhO8mj33v3Fa90qxcTd6xHL68a",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T16:35:48.798Z",
+      "createdAt": "2026-08-22T16:35:48.798Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-5057a3c8-40b5-446c-af49-beb94881f021",
+      "username": "a1787416673344",
+      "displayName": "a1787416673344",
+      "email": "a1787416673344@t.com",
+      "phone": null,
+      "password": "$2a$10$CggtdsJCyVgTZf28XeMDBuMkFOP/9x2m/SzvwxCUxGWngPgRaV8qO",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T16:37:53.660Z",
+      "createdAt": "2026-08-22T16:37:53.660Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-cee144cb-cd05-4564-9658-4785c5ce9681",
+      "username": "alice-1787416917769",
+      "displayName": "alice-1787416917769",
+      "email": "alice-1787416917769@test.com",
+      "phone": null,
+      "password": "$2a$10$1BuECQuMM8VLuzH9MOnCrewRvEBPe13GKwelKT0QxP2tb6Tw3A8/S",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T16:41:57.965Z",
+      "createdAt": "2026-08-22T16:41:57.965Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f",
+      "username": "bob-1787416917769",
+      "displayName": "bob-1787416917769",
+      "email": "bob-1787416917769@test.com",
+      "phone": null,
+      "password": "$2a$10$NPdzOziOW7cUXN66iCFRAecFiCBw9g2vh2CSzGw4rv/bHgbVssndu",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T16:41:58.125Z",
+      "createdAt": "2026-08-22T16:41:58.125Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "username": "berwa",
+      "displayName": "berwa",
+      "email": "berwa@gmail.com",
+      "phone": null,
+      "password": "$2a$10$4SfYXsfiCQRUSLRN051nO.2UDuNo3Ztraw8ugnrFWhUY7d2OO5IKi",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T16:50:54.621Z",
+      "createdAt": "2026-08-22T16:50:54.621Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-85789540-366d-4954-8d2c-214f4e28d9ad",
+      "username": "alice-1787422783357",
+      "displayName": "alice-1787422783357",
+      "email": "alice-1787422783357@test.com",
+      "phone": null,
+      "password": "$2a$10$jqKm0gIZQG15cIkngFy8ROY72/tdLsL27qxFbtpYeumQ19UrpAcHC",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T18:19:43.698Z",
+      "createdAt": "2026-08-22T18:19:43.698Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88",
+      "username": "bob-1787422783357",
+      "displayName": "bob-1787422783357",
+      "email": "bob-1787422783357@test.com",
+      "phone": null,
+      "password": "$2a$10$6XHYVEhmpkrQOurcre5lK.s4qUJfjW6a2yvbApyPaYI8cjr619NF2",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T18:19:44.101Z",
+      "createdAt": "2026-08-22T18:19:44.101Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "username": "iloveyou",
+      "displayName": "i love you",
+      "email": "iloveyou@gmail.com",
+      "phone": null,
+      "password": "$2a$10$sYzOMCN3JkclOZ61Puakh.U9U3nHd5bcifKWzhIzCyI1Xa0Ko5MIi",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": false,
+      "lastSeen": "2026-08-22T18:42:42.929Z",
+      "createdAt": "2026-08-22T18:25:59.772Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-d79506dd-c28f-40fe-bf90-135749af2798",
+      "username": "bestie",
+      "displayName": "bestie",
+      "email": "developer@gmail.com",
+      "phone": null,
+      "password": "$2a$10$CLT/v.HRIygBOrPJV6.MU.WN88rIKtOg6gcHAIuT2y7t81NI7zzEi",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": false,
+      "lastSeen": "2026-08-22T18:36:55.914Z",
+      "createdAt": "2026-08-22T18:36:49.709Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "username": "mybestie",
+      "displayName": "my bestie",
+      "email": "berwa1@gmail.com",
+      "phone": null,
+      "password": "$2a$10$eJ1rrcojeoHkJrlESojM4.RVNtTfI3x7WVF9j4T6jXa21Mf7KY1sm",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T18:52:59.845Z",
+      "createdAt": "2026-08-22T18:39:11.662Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-2839a0bc-876d-4363-97c5-148424f94eda",
+      "username": "alice-1787424161489",
+      "displayName": "alice-1787424161489",
+      "email": "alice-1787424161489@test.com",
+      "phone": null,
+      "password": "$2a$10$t2JjP14gKB1uZatGE18BjOhTpW5WmKWbaC3VQh38J6Ltd2C7Nd8XS",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T18:42:42.278Z",
+      "createdAt": "2026-08-22T18:42:42.278Z",
+      "emailVerified": false,
+      "role": "user"
+    },
+    {
+      "uid": "u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+      "username": "bob-1787424161489",
+      "displayName": "bob-1787424161489",
+      "email": "bob-1787424161489@test.com",
+      "phone": null,
+      "password": "$2a$10$Ufpj12fky0Y3cJ80XHErJeUiFySfNYhIfxG5YxdsbUFZDdRYTJO.y",
+      "photoURL": "",
+      "bio": "",
+      "isOnline": true,
+      "lastSeen": "2026-08-22T18:42:42.620Z",
+      "createdAt": "2026-08-22T18:42:42.620Z",
+      "emailVerified": false,
+      "role": "user"
+    }
+  ],
+  "friends": [
+    {
+      "id": "f1",
+      "userId": "u-alex",
+      "friendId": "u-mia",
+      "createdAt": "2026-08-21T14:48:37.693Z"
+    },
+    {
+      "id": "f2",
+      "userId": "u-mia",
+      "friendId": "u-alex",
+      "createdAt": "2026-08-21T14:48:37.693Z"
+    },
+    {
+      "id": "f-f8822812-ed77-4b72-a636-9b9c856fe424",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "friendId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "createdAt": "2026-08-22T14:25:18.630Z"
+    },
+    {
+      "id": "f-09eefb3c-37a0-4203-9245-e2093701da77",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "friendId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "createdAt": "2026-08-22T14:25:18.631Z"
+    },
+    {
+      "id": "f-548c3124-9667-47d5-ba2e-abcc659fa647",
+      "userId": "u-5575930d-3e36-435c-9534-954c60239ef1",
+      "friendId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "createdAt": "2026-08-22T15:12:25.158Z"
+    },
+    {
+      "id": "f-42ec826e-5c65-4eb9-abb4-5e0beac5ff29",
+      "userId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "friendId": "u-5575930d-3e36-435c-9534-954c60239ef1",
+      "createdAt": "2026-08-22T15:12:25.158Z"
+    },
+    {
+      "id": "f-3d302473-e90d-4daa-a936-4a2164887100",
+      "userId": "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8",
+      "friendId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "createdAt": "2026-08-22T15:17:56.514Z"
+    },
+    {
+      "id": "f-ddf0794c-f9a2-4861-a16c-f3166d246e1c",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "friendId": "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8",
+      "createdAt": "2026-08-22T15:17:56.514Z"
+    },
+    {
+      "id": "f-6335c115-295f-4c96-b18c-4c6dd4ba45fd",
+      "userId": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f",
+      "friendId": "u-cee144cb-cd05-4564-9658-4785c5ce9681",
+      "createdAt": "2026-08-22T16:41:58.241Z"
+    },
+    {
+      "id": "f-f87ebf5c-b3ad-4852-a345-794ee6f2ccdd",
+      "userId": "u-cee144cb-cd05-4564-9658-4785c5ce9681",
+      "friendId": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f",
+      "createdAt": "2026-08-22T16:41:58.241Z"
+    },
+    {
+      "id": "f-01e4c95d-f8ba-4d2d-8394-894352b9ddbc",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "friendId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "createdAt": "2026-08-22T16:56:34.576Z"
+    },
+    {
+      "id": "f-550ed8ce-d6cc-4a4b-9d60-609286827b41",
+      "userId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "friendId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "createdAt": "2026-08-22T16:56:34.576Z"
+    },
+    {
+      "id": "f-5c9f6922-90cb-4cc0-95f1-473033185be4",
+      "userId": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88",
+      "friendId": "u-85789540-366d-4954-8d2c-214f4e28d9ad",
+      "createdAt": "2026-08-22T18:19:44.277Z"
+    },
+    {
+      "id": "f-93c27233-a230-4fdf-a1d4-a2f83138b638",
+      "userId": "u-85789540-366d-4954-8d2c-214f4e28d9ad",
+      "friendId": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88",
+      "createdAt": "2026-08-22T18:19:44.277Z"
+    },
+    {
+      "id": "f-3668e248-8510-418c-8390-a8011c8cea37",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "friendId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "createdAt": "2026-08-22T18:26:57.754Z"
+    },
+    {
+      "id": "f-8f854792-a07b-4518-8511-93e5fe715859",
+      "userId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "friendId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "createdAt": "2026-08-22T18:26:57.754Z"
+    },
+    {
+      "id": "f-617b36dc-9ea6-46cb-bede-540dee4e6bea",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "friendId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "createdAt": "2026-08-22T18:26:59.881Z"
+    },
+    {
+      "id": "f-050189b8-5803-441d-86f1-f1c6ad0c041b",
+      "userId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "friendId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "createdAt": "2026-08-22T18:26:59.881Z"
+    },
+    {
+      "id": "f-3dd9321f-68fa-4708-b9ba-66c06b533864",
+      "userId": "u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+      "friendId": "u-2839a0bc-876d-4363-97c5-148424f94eda",
+      "createdAt": "2026-08-22T18:42:42.765Z"
+    },
+    {
+      "id": "f-264b853c-be08-493e-9453-e1193b8fc369",
+      "userId": "u-2839a0bc-876d-4363-97c5-148424f94eda",
+      "friendId": "u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+      "createdAt": "2026-08-22T18:42:42.765Z"
+    }
+  ],
+  "friendRequests": [
+    {
+      "id": "fr-c6f87302-bd60-46f0-bdb9-2f38c270d28a",
+      "senderId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "receiverId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "status": "pending",
+      "createdAt": "2026-08-22T18:26:14.735Z"
+    },
+    {
+      "id": "fr-6cb91cbb-10ed-4b65-80b7-eba8691647aa",
+      "senderId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "receiverId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "status": "pending",
+      "createdAt": "2026-08-22T18:26:23.798Z"
+    },
+    {
+      "id": "fr-97642103-7874-4d7b-ad78-53f27473d1bf",
+      "senderId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "receiverId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "status": "pending",
+      "createdAt": "2026-08-22T18:39:39.159Z"
+    },
+    {
+      "id": "fr-8ca34e84-ce94-4bd2-8150-436a0039dcfa",
+      "senderId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "receiverId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "status": "pending",
+      "createdAt": "2026-08-22T18:39:40.995Z"
+    },
+    {
+      "id": "fr-124b5b16-5e59-4b93-8e3d-568a89559f9e",
+      "senderId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "receiverId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "status": "pending",
+      "createdAt": "2026-08-22T18:39:56.780Z"
+    },
+    {
+      "id": "fr-0eb763fc-824e-4cb4-9539-e6cda95e4600",
+      "senderId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "receiverId": "u-d79506dd-c28f-40fe-bf90-135749af2798",
+      "status": "pending",
+      "createdAt": "2026-08-22T18:39:59.106Z"
+    }
+  ],
+  "followers": [
+    {
+      "id": "fl1",
+      "userId": "u-mia",
+      "followerId": "u-alex",
+      "createdAt": "2026-08-21T14:48:37.693Z"
+    }
+  ],
+  "following": [
+    {
+      "id": "fo1",
+      "userId": "u-alex",
+      "followingId": "u-mia",
+      "createdAt": "2026-08-21T14:48:37.693Z"
+    }
+  ],
+  "blocks": [],
+  "chats": [
+    {
+      "chatId": "g-d43ed662-68f3-4087-8234-a078c4b31a6b",
+      "type": "group",
+      "title": "Smoke Group",
+      "avatar": null,
+      "participants": [
+        {
+          "uid": "u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+          "displayName": "Smoke Tester",
+          "username": "smoke1787388960964",
+          "photoURL": "",
+          "role": "owner"
+        }
+      ],
+      "lastMessage": "Hello group!",
+      "updatedAt": "2026-08-22T08:56:01.522Z",
+      "createdAt": "2026-08-22T08:56:01.501Z",
+      "createdBy": "u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+      "pinnedBy": [
+        "u-7f9b192e-22ca-4b31-b65e-9687171bd115"
+      ],
+      "mutedBy": [
+        "u-7f9b192e-22ca-4b31-b65e-9687171bd115"
+      ],
+      "archivedBy": [
+        "u-7f9b192e-22ca-4b31-b65e-9687171bd115"
+      ],
+      "lastSenderId": "u-7f9b192e-22ca-4b31-b65e-9687171bd115"
+    },
+    {
+      "chatId": "g-b23c28ef-8a4a-450a-a3f3-b9e85e165516",
+      "type": "group",
+      "title": "Dbg Group",
+      "avatar": null,
+      "participants": [
+        {
+          "uid": "u-02588dc1-2411-47da-a796-295fef4e72ab",
+          "displayName": "dbg1787389488148",
+          "username": "dbg1787389488148",
+          "photoURL": "",
+          "role": "owner"
+        }
+      ],
+      "lastMessage": "Hi there",
+      "updatedAt": "2026-08-22T09:04:48.600Z",
+      "createdAt": "2026-08-22T09:04:48.560Z",
+      "createdBy": "u-02588dc1-2411-47da-a796-295fef4e72ab",
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": [],
+      "lastSenderId": "u-02588dc1-2411-47da-a796-295fef4e72ab"
+    },
+    {
+      "chatId": "g-48d7350f-4c58-4f7e-ac91-4a6770896720",
+      "type": "group",
+      "title": "Smoke Group",
+      "avatar": null,
+      "participants": [
+        {
+          "uid": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+          "displayName": "Smoke Tester",
+          "username": "smoke1787390482471",
+          "photoURL": "",
+          "role": "owner"
+        }
+      ],
+      "lastMessage": "Hello group!",
+      "updatedAt": "2026-08-22T09:21:23.544Z",
+      "createdAt": "2026-08-22T09:21:23.481Z",
+      "createdBy": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+      "pinnedBy": [
+        "u-17a8499a-e52b-4df3-8864-080f261c4e64"
+      ],
+      "mutedBy": [
+        "u-17a8499a-e52b-4df3-8864-080f261c4e64"
+      ],
+      "archivedBy": [
+        "u-17a8499a-e52b-4df3-8864-080f261c4e64"
+      ],
+      "lastSenderId": "u-17a8499a-e52b-4df3-8864-080f261c4e64"
+    },
+    {
+      "chatId": "g-9c52bb6c-09d8-4dd6-9a73-923de0a3a6a2",
+      "type": "group",
+      "title": "Smoke Group",
+      "avatar": null,
+      "participants": [
+        {
+          "uid": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+          "displayName": "Smoke Tester",
+          "username": "smoke1787390677161",
+          "photoURL": "",
+          "role": "owner"
+        }
+      ],
+      "lastMessage": "Hello group!",
+      "updatedAt": "2026-08-22T09:24:38.033Z",
+      "createdAt": "2026-08-22T09:24:38.013Z",
+      "createdBy": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+      "pinnedBy": [
+        "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978"
+      ],
+      "mutedBy": [
+        "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978"
+      ],
+      "archivedBy": [
+        "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978"
+      ],
+      "lastSenderId": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978"
+    },
+    {
+      "chatId": "g-9f0eb101-8519-468f-9b06-bde008917707",
+      "type": "group",
+      "title": "Smoke Group",
+      "avatar": null,
+      "participants": [
+        {
+          "uid": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+          "displayName": "Smoke Tester",
+          "username": "smoke1787391740942",
+          "photoURL": "",
+          "role": "owner"
+        }
+      ],
+      "lastMessage": "Hello group!",
+      "updatedAt": "2026-08-22T09:42:22.204Z",
+      "createdAt": "2026-08-22T09:42:22.174Z",
+      "createdBy": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+      "pinnedBy": [
+        "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae"
+      ],
+      "mutedBy": [
+        "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae"
+      ],
+      "archivedBy": [
+        "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae"
+      ],
+      "lastSenderId": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae"
+    },
+    {
+      "chatId": "g-5309c8ac-4b5e-4ed9-99ea-175deef1c30e",
+      "type": "group",
+      "title": "Check",
+      "avatar": null,
+      "participants": [
+        {
+          "uid": "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c",
+          "displayName": "chk1787397821701",
+          "username": "chk1787397821701",
+          "photoURL": "",
+          "role": "owner"
+        }
+      ],
+      "lastMessage": "ping",
+      "updatedAt": "2026-08-22T11:23:42.083Z",
+      "createdAt": "2026-08-22T11:23:42.027Z",
+      "createdBy": "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c",
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": [],
+      "lastSenderId": "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c"
+    },
+    {
+      "chatId": "g-d1eb4721-758a-431e-8f49-9f5e5944f1ef",
+      "type": "group",
+      "title": "Demo Group",
+      "avatar": null,
+      "participants": [
+        {
+          "uid": "u-ff450478-346a-4e55-9502-6fad76315e1d",
+          "displayName": "run1787399279772",
+          "username": "run1787399279772",
+          "photoURL": "",
+          "role": "owner"
+        }
+      ],
+      "lastMessage": "Hello from run output!",
+      "updatedAt": "2026-08-22T11:48:00.155Z",
+      "createdAt": "2026-08-22T11:48:00.135Z",
+      "createdBy": "u-ff450478-346a-4e55-9502-6fad76315e1d",
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": [],
+      "lastSenderId": "u-ff450478-346a-4e55-9502-6fad76315e1d"
+    },
+    {
+      "chatId": "g-72c49e36-26fb-4b98-ae07-627dde26d2da",
+      "type": "group",
+      "title": "Demo Group",
+      "avatar": null,
+      "participants": [
+        {
+          "uid": "u-ca406df9-c890-478f-a3f5-63a149c3902f",
+          "displayName": "run1787399505095",
+          "username": "run1787399505095",
+          "photoURL": "",
+          "role": "owner"
+        }
+      ],
+      "lastMessage": "Hello from run output!",
+      "updatedAt": "2026-08-22T11:51:45.615Z",
+      "createdAt": "2026-08-22T11:51:45.530Z",
+      "createdBy": "u-ca406df9-c890-478f-a3f5-63a149c3902f",
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": [],
+      "lastSenderId": "u-ca406df9-c890-478f-a3f5-63a149c3902f"
+    },
+    {
+      "chatId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+          "displayName": "amani",
+          "username": "amani",
+          "photoURL": ""
+        },
+        {
+          "uid": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+          "displayName": "keza",
+          "username": "keza",
+          "photoURL": "blob:http://localhost:4000/a8891d7c-6be6-43b2-8241-bda58469257e"
+        }
+      ],
+      "lastMessage": "am good",
+      "updatedAt": "2026-08-22T14:33:52.432Z",
+      "createdAt": "2026-08-22T14:25:18.673Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": [],
+      "lastSenderId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d"
+    },
+    {
+      "chatId": "u-5575930d-3e36-435c-9534-954c60239ef1_u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-5575930d-3e36-435c-9534-954c60239ef1",
+          "displayName": "bob-feaa872d",
+          "username": "bob-feaa872d",
+          "photoURL": ""
+        },
+        {
+          "uid": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+          "displayName": "alice-feaa872d",
+          "username": "alice-feaa872d",
+          "photoURL": ""
+        }
+      ],
+      "lastMessage": "Hey Bob!",
+      "updatedAt": "2026-08-22T15:12:25.357Z",
+      "createdAt": "2026-08-22T15:12:25.228Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": [],
+      "lastSenderId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3"
+    },
+    {
+      "chatId": "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8",
+          "displayName": "yvette",
+          "username": "yvette",
+          "photoURL": ""
+        },
+        {
+          "uid": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+          "displayName": "keza",
+          "username": "keza",
+          "photoURL": "blob:http://localhost:4000/a8891d7c-6be6-43b2-8241-bda58469257e"
+        }
+      ],
+      "lastMessage": "Start a conversation",
+      "updatedAt": "2026-08-22T15:17:56.552Z",
+      "createdAt": "2026-08-22T15:17:56.552Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": []
+    },
+    {
+      "chatId": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f_u-cee144cb-cd05-4564-9658-4785c5ce9681",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f",
+          "displayName": "bob-1787416917769",
+          "username": "bob-1787416917769",
+          "photoURL": ""
+        },
+        {
+          "uid": "u-cee144cb-cd05-4564-9658-4785c5ce9681",
+          "displayName": "alice-1787416917769",
+          "username": "alice-1787416917769",
+          "photoURL": ""
+        }
+      ],
+      "lastMessage": "Start a conversation",
+      "updatedAt": "2026-08-22T16:41:58.296Z",
+      "createdAt": "2026-08-22T16:41:58.296Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": []
+    },
+    {
+      "chatId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba_u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+          "displayName": "amani",
+          "username": "amani",
+          "photoURL": ""
+        },
+        {
+          "uid": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+          "displayName": "berwa",
+          "username": "berwa",
+          "photoURL": ""
+        }
+      ],
+      "lastMessage": "Start a conversation",
+      "updatedAt": "2026-08-22T16:56:34.583Z",
+      "createdAt": "2026-08-22T16:56:34.583Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": []
+    },
+    {
+      "chatId": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88_u-85789540-366d-4954-8d2c-214f4e28d9ad",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88",
+          "displayName": "bob-1787422783357",
+          "username": "bob-1787422783357",
+          "photoURL": ""
+        },
+        {
+          "uid": "u-85789540-366d-4954-8d2c-214f4e28d9ad",
+          "displayName": "alice-1787422783357",
+          "username": "alice-1787422783357",
+          "photoURL": ""
+        }
+      ],
+      "lastMessage": "Start a conversation",
+      "updatedAt": "2026-08-22T18:19:44.286Z",
+      "createdAt": "2026-08-22T18:19:44.286Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": []
+    },
+    {
+      "chatId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+          "displayName": "keza",
+          "username": "keza",
+          "photoURL": "blob:http://localhost:4000/a8891d7c-6be6-43b2-8241-bda58469257e"
+        },
+        {
+          "uid": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+          "displayName": "berwa",
+          "username": "berwa",
+          "photoURL": ""
+        }
+      ],
+      "lastMessage": "Start a conversation",
+      "updatedAt": "2026-08-22T18:26:57.804Z",
+      "createdAt": "2026-08-22T18:26:57.804Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": []
+    },
+    {
+      "chatId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+          "displayName": "keza",
+          "username": "keza",
+          "photoURL": "blob:http://localhost:4000/a8891d7c-6be6-43b2-8241-bda58469257e"
+        },
+        {
+          "uid": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+          "displayName": "i love you",
+          "username": "iloveyou",
+          "photoURL": ""
+        }
+      ],
+      "lastMessage": "Start a conversation",
+      "updatedAt": "2026-08-22T18:26:59.899Z",
+      "createdAt": "2026-08-22T18:26:59.899Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": []
+    },
+    {
+      "chatId": "u-2839a0bc-876d-4363-97c5-148424f94eda_u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+      "type": "direct",
+      "title": null,
+      "participants": [
+        {
+          "uid": "u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+          "displayName": "bob-1787424161489",
+          "username": "bob-1787424161489",
+          "photoURL": ""
+        },
+        {
+          "uid": "u-2839a0bc-876d-4363-97c5-148424f94eda",
+          "displayName": "alice-1787424161489",
+          "username": "alice-1787424161489",
+          "photoURL": ""
+        }
+      ],
+      "lastMessage": "Start a conversation",
+      "updatedAt": "2026-08-22T18:42:42.783Z",
+      "createdAt": "2026-08-22T18:42:42.783Z",
+      "avatar": null,
+      "isGroup": false,
+      "pinnedBy": [],
+      "mutedBy": [],
+      "archivedBy": []
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-b2973e4b-8e72-46bd-8712-4e6502a27b38",
+      "chatId": "g-d43ed662-68f3-4087-8234-a078c4b31a6b",
+      "senderId": "u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+      "type": "text",
+      "text": "Edited!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [
+        {
+          "userId": "u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+          "emoji": "👍",
+          "createdAt": "2026-08-22T08:56:01.572Z"
+        }
+      ],
+      "readBy": [
+        "u-7f9b192e-22ca-4b31-b65e-9687171bd115"
+      ],
+      "deliveredTo": [
+        "u-7f9b192e-22ca-4b31-b65e-9687171bd115"
+      ],
+      "edited": true,
+      "deletedForMe": [],
+      "deletedForEveryone": true,
+      "createdAt": "2026-08-22T08:56:01.519Z",
+      "editedAt": "2026-08-22T08:56:01.551Z"
+    },
+    {
+      "id": "msg-e8975686-24c3-4216-818f-110a2165b55c",
+      "chatId": "u-202b798f-11ac-4e7e-9b69-195c0473dd93_u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+      "senderId": "u-202b798f-11ac-4e7e-9b69-195c0473dd93",
+      "type": "text",
+      "text": "Hey there!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-202b798f-11ac-4e7e-9b69-195c0473dd93",
+        "u-7f9b192e-22ca-4b31-b65e-9687171bd115"
+      ],
+      "deliveredTo": [
+        "u-202b798f-11ac-4e7e-9b69-195c0473dd93"
+      ],
+      "edited": false,
+      "deletedForMe": [],
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T08:56:01.969Z"
+    },
+    {
+      "id": "msg-881c1dc5-ea2b-4172-ab1a-c93b17dcf9ce",
+      "chatId": "g-b23c28ef-8a4a-450a-a3f3-b9e85e165516",
+      "senderId": "u-02588dc1-2411-47da-a796-295fef4e72ab",
+      "type": "text",
+      "text": "Hi there",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-02588dc1-2411-47da-a796-295fef4e72ab"
+      ],
+      "deliveredTo": [
+        "u-02588dc1-2411-47da-a796-295fef4e72ab"
+      ],
+      "edited": false,
+      "deletedForMe": [],
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T09:04:48.596Z"
+    },
+    {
+      "id": "msg-b532c553-4292-4107-8262-c3557fc3b33a",
+      "chatId": "g-48d7350f-4c58-4f7e-ac91-4a6770896720",
+      "senderId": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+      "type": "text",
+      "text": "Edited!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [
+        {
+          "userId": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+          "emoji": "👍",
+          "createdAt": "2026-08-22T09:21:23.638Z"
+        }
+      ],
+      "readBy": [
+        "u-17a8499a-e52b-4df3-8864-080f261c4e64"
+      ],
+      "deliveredTo": [
+        "u-17a8499a-e52b-4df3-8864-080f261c4e64"
+      ],
+      "edited": true,
+      "deletedForMe": false,
+      "deletedForEveryone": true,
+      "createdAt": "2026-08-22T09:21:23.538Z",
+      "editedAt": "2026-08-22T09:21:23.599Z"
+    },
+    {
+      "id": "msg-6c9d268e-dd65-4faf-8cbd-5a65df4d1e63",
+      "chatId": "u-17a8499a-e52b-4df3-8864-080f261c4e64_u-70e6ff29-fc65-46f3-b81e-f7b18d001ffd",
+      "senderId": "u-70e6ff29-fc65-46f3-b81e-f7b18d001ffd",
+      "type": "text",
+      "text": "Hey there!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-70e6ff29-fc65-46f3-b81e-f7b18d001ffd",
+        "u-17a8499a-e52b-4df3-8864-080f261c4e64"
+      ],
+      "deliveredTo": [
+        "u-70e6ff29-fc65-46f3-b81e-f7b18d001ffd"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T09:21:24.765Z"
+    },
+    {
+      "id": "msg-6eb5d033-9c3b-4fc7-a2ec-003d057c2c44",
+      "chatId": "g-9c52bb6c-09d8-4dd6-9a73-923de0a3a6a2",
+      "senderId": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+      "type": "text",
+      "text": "Edited!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [
+        {
+          "userId": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+          "emoji": "👍",
+          "createdAt": "2026-08-22T09:24:38.069Z"
+        }
+      ],
+      "readBy": [
+        "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978"
+      ],
+      "deliveredTo": [
+        "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978"
+      ],
+      "edited": true,
+      "deletedForMe": false,
+      "deletedForEveryone": true,
+      "createdAt": "2026-08-22T09:24:38.032Z",
+      "editedAt": "2026-08-22T09:24:38.053Z"
+    },
+    {
+      "id": "msg-2b372833-30d5-4d44-8073-08b01ebc8f75",
+      "chatId": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978_u-ffc61cd6-1b12-4aa0-b959-2993f07073b2",
+      "senderId": "u-ffc61cd6-1b12-4aa0-b959-2993f07073b2",
+      "type": "text",
+      "text": "Hey there!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-ffc61cd6-1b12-4aa0-b959-2993f07073b2",
+        "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978"
+      ],
+      "deliveredTo": [
+        "u-ffc61cd6-1b12-4aa0-b959-2993f07073b2"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T09:24:38.582Z"
+    },
+    {
+      "id": "msg-5787878a-33dc-4fa1-bc4a-4e4c521e68a3",
+      "chatId": "g-9f0eb101-8519-468f-9b06-bde008917707",
+      "senderId": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+      "type": "text",
+      "text": "Edited!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [
+        {
+          "userId": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+          "emoji": "👍",
+          "createdAt": "2026-08-22T09:42:22.246Z"
+        }
+      ],
+      "readBy": [
+        "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae"
+      ],
+      "deliveredTo": [
+        "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae"
+      ],
+      "edited": true,
+      "deletedForMe": false,
+      "deletedForEveryone": true,
+      "createdAt": "2026-08-22T09:42:22.202Z",
+      "editedAt": "2026-08-22T09:42:22.230Z"
+    },
+    {
+      "id": "msg-f88ecd69-8c81-4415-a3a5-7ecab3161047",
+      "chatId": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae_u-48ccf031-f3f8-443a-bcfa-2c3f9108a040",
+      "senderId": "u-48ccf031-f3f8-443a-bcfa-2c3f9108a040",
+      "type": "text",
+      "text": "Hey there!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-48ccf031-f3f8-443a-bcfa-2c3f9108a040",
+        "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae"
+      ],
+      "deliveredTo": [
+        "u-48ccf031-f3f8-443a-bcfa-2c3f9108a040"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T09:42:23.709Z"
+    },
+    {
+      "id": "msg-a1baa4a0-e788-4d2c-a04c-d39573659196",
+      "chatId": "g-5309c8ac-4b5e-4ed9-99ea-175deef1c30e",
+      "senderId": "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c",
+      "type": "text",
+      "text": "ping",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c"
+      ],
+      "deliveredTo": [
+        "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T11:23:42.078Z"
+    },
+    {
+      "id": "msg-a92cbb71-a58a-47a2-995c-75f3f01f7a34",
+      "chatId": "g-d1eb4721-758a-431e-8f49-9f5e5944f1ef",
+      "senderId": "u-ff450478-346a-4e55-9502-6fad76315e1d",
+      "type": "text",
+      "text": "Hello from run output!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-ff450478-346a-4e55-9502-6fad76315e1d"
+      ],
+      "deliveredTo": [
+        "u-ff450478-346a-4e55-9502-6fad76315e1d"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T11:48:00.152Z"
+    },
+    {
+      "id": "msg-ea73b11c-18b9-421b-8c47-1c5e95baad8e",
+      "chatId": "g-72c49e36-26fb-4b98-ae07-627dde26d2da",
+      "senderId": "u-ca406df9-c890-478f-a3f5-63a149c3902f",
+      "type": "text",
+      "text": "Hello from run output!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-ca406df9-c890-478f-a3f5-63a149c3902f"
+      ],
+      "deliveredTo": [
+        "u-ca406df9-c890-478f-a3f5-63a149c3902f"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T11:51:45.598Z"
+    },
+    {
+      "id": "msg-33de6fe9-fa9b-4d1a-af62-d48db6588972",
+      "chatId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "senderId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "type": "text",
+      "text": "hi",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba"
+      ],
+      "deliveredTo": [
+        "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T14:32:28.784Z"
+    },
+    {
+      "id": "msg-5ed6db78-4d3b-4ae3-9690-299140d2bf54",
+      "chatId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "senderId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "text",
+      "text": "how au",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-f319090c-2003-40f5-9be4-7b90d1061f3d"
+      ],
+      "deliveredTo": [
+        "u-f319090c-2003-40f5-9be4-7b90d1061f3d"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T14:32:51.500Z"
+    },
+    {
+      "id": "msg-00b868b3-afec-4062-b359-c27a60890cc4",
+      "chatId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "senderId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "type": "text",
+      "text": "am fine",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba"
+      ],
+      "deliveredTo": [
+        "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T14:33:08.646Z"
+    },
+    {
+      "id": "msg-31b554fd-f5b4-4f6a-8b5c-6d2cda6c5335",
+      "chatId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "senderId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "type": "text",
+      "text": "and u?",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba"
+      ],
+      "deliveredTo": [
+        "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T14:33:15.950Z"
+    },
+    {
+      "id": "msg-953271be-fe6e-410c-87b3-be8e55151072",
+      "chatId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba_u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "senderId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "text",
+      "text": "am good",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-f319090c-2003-40f5-9be4-7b90d1061f3d"
+      ],
+      "deliveredTo": [
+        "u-f319090c-2003-40f5-9be4-7b90d1061f3d"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T14:33:52.428Z"
+    },
+    {
+      "id": "msg-09ee2503-ce1e-4c9b-b4dd-7548b0f1a5b9",
+      "chatId": "u-5575930d-3e36-435c-9534-954c60239ef1_u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "senderId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "type": "text",
+      "text": "Hey Bob!",
+      "image": null,
+      "file": null,
+      "voice": null,
+      "replyTo": null,
+      "reactions": [],
+      "readBy": [
+        "u-dad83e38-fb58-4537-a89e-d63e52374ee3"
+      ],
+      "deliveredTo": [
+        "u-dad83e38-fb58-4537-a89e-d63e52374ee3"
+      ],
+      "edited": false,
+      "deletedForMe": false,
+      "deletedForEveryone": false,
+      "createdAt": "2026-08-22T15:12:25.353Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-8cf9c981-6d02-426a-8e04-92379bdeb153",
+      "userId": "u-alex",
+      "read": false,
+      "createdAt": "2026-08-22T09:21:24.312Z",
+      "title": "New follower",
+      "body": "smoke1787390482471 started following you",
+      "actorId": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+      "type": "follow"
+    },
+    {
+      "id": "n-5c323814-35b4-4c41-a2a7-d56988b447ca",
+      "userId": "u-alex",
+      "read": false,
+      "createdAt": "2026-08-22T09:24:38.229Z",
+      "title": "New follower",
+      "body": "smoke1787390677161 started following you",
+      "actorId": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+      "type": "follow"
+    },
+    {
+      "id": "n-a67b3775-572d-4689-b7c6-d774efd28831",
+      "userId": "u-alex",
+      "read": false,
+      "createdAt": "2026-08-22T09:42:22.599Z",
+      "title": "New follower",
+      "body": "smoke1787391740942 started following you",
+      "actorId": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+      "type": "follow"
+    },
+    {
+      "id": "n-0ce951a5-fd45-4138-b554-b68711c6466a",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "read": true,
+      "createdAt": "2026-08-22T14:22:39.859Z",
+      "title": "New friend request",
+      "body": "keza sent you a friend request",
+      "actorId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-6e436760-146f-4699-b84e-117aa44b8178",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "read": true,
+      "createdAt": "2026-08-22T14:25:18.690Z",
+      "title": "Request accepted",
+      "body": "amani accepted your friend request",
+      "actorId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "type": "friend_accept"
+    },
+    {
+      "id": "n-a1d8b8ea-dafc-48b3-be15-b0a5deee4f35",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "read": false,
+      "createdAt": "2026-08-22T14:32:51.512Z",
+      "title": "New message",
+      "body": "From keza: how au",
+      "actorId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "message"
+    },
+    {
+      "id": "n-cd0fabbf-02c4-4ba9-b984-fe471db3cc3d",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "read": false,
+      "createdAt": "2026-08-22T14:33:08.662Z",
+      "title": "New message",
+      "body": "From amani: am fine",
+      "actorId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "type": "message"
+    },
+    {
+      "id": "n-3e1359eb-504d-4c95-b121-a67b89d76c4c",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "read": false,
+      "createdAt": "2026-08-22T14:33:52.444Z",
+      "title": "New message",
+      "body": "From keza: am good",
+      "actorId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "message"
+    },
+    {
+      "id": "n-318681fb-37ca-4bcd-9731-00c7fa5e9bd9",
+      "userId": "u-5575930d-3e36-435c-9534-954c60239ef1",
+      "read": false,
+      "createdAt": "2026-08-22T15:12:25.075Z",
+      "title": "New friend request",
+      "body": "alice-feaa872d sent you a friend request",
+      "actorId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-ce20fd93-fae6-44cf-b908-a136a103e5ca",
+      "userId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "read": false,
+      "createdAt": "2026-08-22T15:12:25.232Z",
+      "title": "Request accepted",
+      "body": "bob-feaa872d accepted your friend request",
+      "actorId": "u-5575930d-3e36-435c-9534-954c60239ef1",
+      "type": "friend_accept"
+    },
+    {
+      "id": "n-3b55490b-4555-41c0-998a-2ca66bc35d5d",
+      "userId": "u-5575930d-3e36-435c-9534-954c60239ef1",
+      "read": false,
+      "createdAt": "2026-08-22T15:12:25.368Z",
+      "title": "New message",
+      "body": "From alice-feaa872d: Hey Bob!",
+      "actorId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "type": "message"
+    },
+    {
+      "id": "n-321f1933-498d-4d6f-a366-7dc7bacdfe04",
+      "userId": "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8",
+      "read": false,
+      "createdAt": "2026-08-22T15:17:30.132Z",
+      "title": "New friend request",
+      "body": "keza sent you a friend request",
+      "actorId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-fa478f7c-8a5c-4688-a410-7ffe103c751f",
+      "userId": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f",
+      "read": false,
+      "createdAt": "2026-08-22T16:41:58.176Z",
+      "title": "New friend request",
+      "body": "alice-1787416917769 sent you a friend request",
+      "actorId": "u-cee144cb-cd05-4564-9658-4785c5ce9681",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-6fad765e-3971-4987-be38-415acfe756e2",
+      "userId": "u-cee144cb-cd05-4564-9658-4785c5ce9681",
+      "read": false,
+      "createdAt": "2026-08-22T16:41:58.335Z",
+      "title": "Request accepted",
+      "body": "bob-1787416917769 accepted your friend request",
+      "actorId": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f",
+      "type": "friend_accept"
+    },
+    {
+      "id": "n-f8b0712b-6cb3-4c7f-90b3-c51da3012a48",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "read": false,
+      "createdAt": "2026-08-22T16:51:06.121Z",
+      "title": "New friend request",
+      "body": "berwa sent you a friend request",
+      "actorId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-99367097-105c-4ebf-b445-4fda7c8c4656",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "read": false,
+      "createdAt": "2026-08-22T16:51:09.103Z",
+      "title": "New friend request",
+      "body": "berwa sent you a friend request",
+      "actorId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-a99326fa-bc0e-41d4-8795-39fd63a45e2d",
+      "userId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "read": false,
+      "createdAt": "2026-08-22T16:56:34.588Z",
+      "title": "Request accepted",
+      "body": "amani accepted your friend request",
+      "actorId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "type": "friend_accept"
+    },
+    {
+      "id": "n-f85a2c07-6730-41b9-afb6-b76fb6b4e550",
+      "userId": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88",
+      "read": false,
+      "createdAt": "2026-08-22T18:19:44.212Z",
+      "title": "New friend request",
+      "body": "alice-1787422783357 sent you a friend request",
+      "actorId": "u-85789540-366d-4954-8d2c-214f4e28d9ad",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-03bd081d-3b9c-4718-abb5-06162965e0e5",
+      "userId": "u-85789540-366d-4954-8d2c-214f4e28d9ad",
+      "read": false,
+      "createdAt": "2026-08-22T18:19:44.295Z",
+      "title": "Request accepted",
+      "body": "bob-1787422783357 accepted your friend request",
+      "actorId": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88",
+      "type": "friend_accept"
+    },
+    {
+      "id": "n-9b52fa8f-7c51-4dbf-a7a0-ef4c7b885f65",
+      "userId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "read": false,
+      "createdAt": "2026-08-22T18:26:14.750Z",
+      "title": "New friend request",
+      "body": "iloveyou sent you a friend request",
+      "actorId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-4fcfeea5-fc4b-49e4-9826-aad7989d5fcb",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "read": false,
+      "createdAt": "2026-08-22T18:26:23.820Z",
+      "title": "New friend request",
+      "body": "iloveyou sent you a friend request",
+      "actorId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-a29fc192-94b1-483f-9ee9-b20258547f33",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "read": false,
+      "createdAt": "2026-08-22T18:26:25.962Z",
+      "title": "New friend request",
+      "body": "iloveyou sent you a friend request",
+      "actorId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-d70267d6-9a0c-4bee-b866-d1b7ac33e828",
+      "userId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "read": false,
+      "createdAt": "2026-08-22T18:26:57.840Z",
+      "title": "Request accepted",
+      "body": "keza accepted your friend request",
+      "actorId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "friend_accept"
+    },
+    {
+      "id": "n-828ae755-ee38-4b36-96ce-6778c778dd56",
+      "userId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "read": false,
+      "createdAt": "2026-08-22T18:26:59.907Z",
+      "title": "Request accepted",
+      "body": "keza accepted your friend request",
+      "actorId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "type": "friend_accept"
+    },
+    {
+      "id": "n-ab5978cd-f4c2-4bff-94ff-7123301d6b16",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "read": false,
+      "createdAt": "2026-08-22T18:39:39.219Z",
+      "title": "New friend request",
+      "body": "mybestie sent you a friend request",
+      "actorId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-73a4b46c-ee30-4fd9-89c8-c1ef806fd676",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "read": false,
+      "createdAt": "2026-08-22T18:39:41.014Z",
+      "title": "New friend request",
+      "body": "mybestie sent you a friend request",
+      "actorId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-3c97672a-0082-479d-9664-9cea07e97294",
+      "userId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "read": false,
+      "createdAt": "2026-08-22T18:39:56.797Z",
+      "title": "New friend request",
+      "body": "mybestie sent you a friend request",
+      "actorId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-e52bb002-5fd6-4c6f-9e2f-0cdeb956adc4",
+      "userId": "u-d79506dd-c28f-40fe-bf90-135749af2798",
+      "read": false,
+      "createdAt": "2026-08-22T18:39:59.146Z",
+      "title": "New friend request",
+      "body": "mybestie sent you a friend request",
+      "actorId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-c9c3a560-76e7-4e71-9192-0b498b5c0783",
+      "userId": "u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+      "read": false,
+      "createdAt": "2026-08-22T18:42:42.718Z",
+      "title": "New friend request",
+      "body": "alice-1787424161489 sent you a friend request",
+      "actorId": "u-2839a0bc-876d-4363-97c5-148424f94eda",
+      "type": "friend_request"
+    },
+    {
+      "id": "n-40e407bf-5211-4ead-9e94-8d3d9a68801c",
+      "userId": "u-2839a0bc-876d-4363-97c5-148424f94eda",
+      "read": false,
+      "createdAt": "2026-08-22T18:42:42.787Z",
+      "title": "Request accepted",
+      "body": "bob-1787424161489 accepted your friend request",
+      "actorId": "u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+      "type": "friend_accept"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-936a537b-a6d6-4c5d-baf7-b9350f8030d5",
+      "userId": "u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+      "media": "https://example.com/a.jpg",
+      "type": "image",
+      "text": "",
+      "caption": "",
+      "viewCount": 0,
+      "views": [],
+      "reactions": [],
+      "createdAt": "2026-08-22T08:56:01.652Z",
+      "expiresAt": "2026-08-23T08:56:01.652Z"
+    },
+    {
+      "id": "story-ca434634-25a3-4406-92d0-b34930eeadd3",
+      "userId": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+      "media": "https://example.com/a.jpg",
+      "type": "image",
+      "text": "",
+      "caption": "",
+      "viewCount": 0,
+      "views": [],
+      "reactions": [],
+      "createdAt": "2026-08-22T09:21:24.051Z",
+      "expiresAt": "2026-08-23T09:21:24.051Z"
+    },
+    {
+      "id": "story-bdf438d9-d17a-4a52-b16c-81ff1c0cddb7",
+      "userId": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+      "media": "https://example.com/a.jpg",
+      "type": "image",
+      "text": "",
+      "caption": "",
+      "viewCount": 0,
+      "views": [],
+      "reactions": [],
+      "createdAt": "2026-08-22T09:24:38.134Z",
+      "expiresAt": "2026-08-23T09:24:38.134Z"
+    },
+    {
+      "id": "story-7a60c5c2-18e6-417a-97e8-d19c47526c11",
+      "userId": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+      "media": "https://example.com/a.jpg",
+      "type": "image",
+      "text": "",
+      "caption": "",
+      "viewCount": 0,
+      "views": [],
+      "reactions": [],
+      "createdAt": "2026-08-22T09:42:22.337Z",
+      "expiresAt": "2026-08-23T09:42:22.337Z"
+    },
+    {
+      "id": "story-e46347dd-89c7-4fa5-903e-3e3c71821d53",
+      "userId": "u-ff450478-346a-4e55-9502-6fad76315e1d",
+      "media": "https://example.com/img.jpg",
+      "type": "image",
+      "text": "",
+      "caption": "",
+      "viewCount": 0,
+      "views": [],
+      "reactions": [],
+      "createdAt": "2026-08-22T11:48:00.198Z",
+      "expiresAt": "2026-08-23T11:48:00.198Z"
+    },
+    {
+      "id": "story-752cfc52-ded9-4757-aad9-6ae8d0ac0c2e",
+      "userId": "u-ca406df9-c890-478f-a3f5-63a149c3902f",
+      "media": "https://example.com/img.jpg",
+      "type": "image",
+      "text": "",
+      "caption": "",
+      "viewCount": 0,
+      "views": [],
+      "reactions": [],
+      "createdAt": "2026-08-22T11:51:45.783Z",
+      "expiresAt": "2026-08-23T11:51:45.783Z"
+    }
+  ],
+  "highlights": [],
+  "refreshTokens": [
+    {
+      "id": "rt-800eb2d8-c09c-4ccb-bf02-f50b5c5947a7",
+      "userId": "u-8647c6cf-454f-4dd2-8cc5-483a3e17cfed",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTg2NDdjNmNmLTQ1NGYtNGRkMi04Y2M1LTQ4M2EzZTE3Y2ZlZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczMjM3MTgsImV4cCI6MTc4OTkxNTcxOH0.HR0uy04azhZKREZ_yEXIzWgGuiAtRoDWWX7Pdk5ghO0",
+      "deviceId": "dev-0961a97a-d4bb-4e97-a508-017a00898f1e",
+      "createdAt": "2026-08-21T14:48:38.019Z",
+      "expiresAt": "2026-09-20T14:48:38.019Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-8e53fc69-c966-4ee3-967a-a90c2991189e",
+      "userId": "u-8647c6cf-454f-4dd2-8cc5-483a3e17cfed",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTg2NDdjNmNmLTQ1NGYtNGRkMi04Y2M1LTQ4M2EzZTE3Y2ZlZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczMjM3NjUsImV4cCI6MTc4OTkxNTc2NX0.3YrY-7Z5mQREMCOEm2dUAWXuJq8pifcIAT0ioWR5hjQ",
+      "deviceId": "dev-1ed9c01d-1909-4e0d-811a-cf2b393fb47f",
+      "createdAt": "2026-08-21T14:49:25.745Z",
+      "expiresAt": "2026-09-20T14:49:25.745Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-40be108b-2afb-4eaa-9205-854d2e536662",
+      "userId": "u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTdmOWIxOTJlLTIyY2EtNGIzMS1iNjVlLTk2ODcxNzFiZDExNSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczODg5NjEsImV4cCI6MTc4OTk4MDk2MX0.YUTtUPi79DYEj9IC7TUe1LNYU4X1AuQFkNiw7HP0dMA",
+      "deviceId": "dev-5ecb182d-6ef1-4766-ad8f-3f5e33bd6977",
+      "createdAt": "2026-08-22T08:56:01.172Z",
+      "expiresAt": "2026-09-21T08:56:01.172Z",
+      "revoked": true
+    },
+    {
+      "id": "rt-6df6119b-344f-4121-9e49-d50b3f8d6f76",
+      "userId": "u-7f9b192e-22ca-4b31-b65e-9687171bd115",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTdmOWIxOTJlLTIyY2EtNGIzMS1iNjVlLTk2ODcxNzFiZDExNSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczODg5NjEsImV4cCI6MTc4OTk4MDk2MX0.YUTtUPi79DYEj9IC7TUe1LNYU4X1AuQFkNiw7HP0dMA",
+      "deviceId": "dev-2e207d6a-70e6-4eae-9122-faed0546a315",
+      "createdAt": "2026-08-22T08:56:01.315Z",
+      "expiresAt": "2026-09-21T08:56:01.315Z",
+      "revoked": true
+    },
+    {
+      "id": "rt-b0d57d29-f318-4b70-a98c-399942c90fad",
+      "userId": "u-02588dc1-2411-47da-a796-295fef4e72ab",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTAyNTg4ZGMxLTI0MTEtNDdkYS1hNzk2LTI5NWZlZjRlNzJhYiIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczODk0ODgsImV4cCI6MTc4OTk4MTQ4OH0.ySkyZsa6NHQRqsngQwhuiZsXfpHmynBaCbTZg-Z5134",
+      "deviceId": "dev-57da4e7e-487f-42e5-9771-bd022c413539",
+      "createdAt": "2026-08-22T09:04:48.516Z",
+      "expiresAt": "2026-09-21T09:04:48.516Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-96599950-15b0-42a9-b43a-9e25c908c123",
+      "userId": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTE3YTg0OTlhLWU1MmItNGRmMy04ODY0LTA4MGYyNjFjNGU2NCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTA0ODIsImV4cCI6MTc4OTk4MjQ4Mn0.EOrLCJ9wpI8RX5QDtov0bOLXJcSsiRaTNbKmdaVymO0",
+      "deviceId": "dev-7f3b388b-509f-4615-94a5-b9e1e15da46f",
+      "createdAt": "2026-08-22T09:21:22.781Z",
+      "expiresAt": "2026-09-21T09:21:22.781Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-48cbbb5c-d188-4b03-8152-cb2e01a4d6a9",
+      "userId": "u-17a8499a-e52b-4df3-8864-080f261c4e64",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTE3YTg0OTlhLWU1MmItNGRmMy04ODY0LTA4MGYyNjFjNGU2NCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTA0ODMsImV4cCI6MTc4OTk4MjQ4M30.NjOFz-2PBH6_6JnFKzXiegWMBG-dIhX3IqAfdD8fuHs",
+      "deviceId": "dev-b89a653a-2079-433c-b975-e4a1a9e8a7d5",
+      "createdAt": "2026-08-22T09:21:23.154Z",
+      "expiresAt": "2026-09-21T09:21:23.154Z",
+      "revoked": true
+    },
+    {
+      "id": "rt-9ad9559b-d870-4f19-b85a-6e1ede242548",
+      "userId": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTgyYjUyNjRiLTYwOTYtNGNjZS04YWQ0LWRkZmNkY2JlZjk3OCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTA2NzcsImV4cCI6MTc4OTk4MjY3N30.-zsLGIDfP8b37u07vJGIzbp-glcLtvDwTHa5H6hx5iU",
+      "deviceId": "dev-995c1032-0295-4164-92a3-c73cc8e9e302",
+      "createdAt": "2026-08-22T09:24:37.419Z",
+      "expiresAt": "2026-09-21T09:24:37.419Z",
+      "revoked": true
+    },
+    {
+      "id": "rt-e5669fd2-cbf3-4b3a-86d8-b68555130e99",
+      "userId": "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTgyYjUyNjRiLTYwOTYtNGNjZS04YWQ0LWRkZmNkY2JlZjk3OCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTA2NzcsImV4cCI6MTc4OTk4MjY3N30.-zsLGIDfP8b37u07vJGIzbp-glcLtvDwTHa5H6hx5iU",
+      "deviceId": "dev-6577e4b9-70cf-4dcc-b79f-b07494a5a018",
+      "createdAt": "2026-08-22T09:24:37.632Z",
+      "expiresAt": "2026-09-21T09:24:37.632Z",
+      "revoked": true
+    },
+    {
+      "id": "rt-bda809f5-dd76-412f-9a8e-bb52802434cf",
+      "userId": "u-c37972cd-1c68-4690-96b8-86311f9fbbc7",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWMzNzk3MmNkLTFjNjgtNDY5MC05NmI4LTg2MzExZjlmYmJjNyIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTExODQsImV4cCI6MTc4OTk4MzE4NH0.fOodJlYw8JY78fBNcWqbwRoxa8yc8Uhe3n-A6uFHE54",
+      "deviceId": "dev-1bd01cca-e045-485d-991b-31471fcf3316",
+      "createdAt": "2026-08-22T09:33:04.438Z",
+      "expiresAt": "2026-09-21T09:33:04.438Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-b9027157-4780-43d4-8cd8-2cf0ce70473a",
+      "userId": "u-5fb48fec-8555-4b44-80b2-f02c9a26a7c0",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTVmYjQ4ZmVjLTg1NTUtNGI0NC04MGIyLWYwMmM5YTI2YTdjMCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTEyMTksImV4cCI6MTc4OTk4MzIxOX0.q4bEM5CHzovXs1xWuRy1gS6ohHD2z76k_7PZS7vSvXc",
+      "deviceId": "dev-1e42e648-2d97-4c9c-86b0-75a802604d9b",
+      "createdAt": "2026-08-22T09:33:40.036Z",
+      "expiresAt": "2026-09-21T09:33:40.039Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-3f0408f8-d313-40f6-a260-39052519138f",
+      "userId": "u-ff68282b-a287-44ea-9546-e45b9908a7f1",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWZmNjgyODJiLWEyODctNDRlYS05NTQ2LWU0NWI5OTA4YTdmMSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTE0NzYsImV4cCI6MTc4OTk4MzQ3Nn0.XOO-rYgJINiAL6P2UX96tm45yNRjkTPiI3slZcXjVrA",
+      "deviceId": "dev-177d08c0-7912-49e9-850a-b86344b8f8ba",
+      "createdAt": "2026-08-22T09:37:56.286Z",
+      "expiresAt": "2026-09-21T09:37:56.286Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-b07ddd7f-7125-445f-9e03-926607ac9a80",
+      "userId": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTQ0NzVjZTBiLWEzZTEtNDAzMy04YTdiLThiZTZiNzQ2MjhhZSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTE3NDEsImV4cCI6MTc4OTk4Mzc0MX0.-R1AAc-JDlniJROT5Ly3KTuJwILTjXpKw1Ne50k61R8",
+      "deviceId": "dev-e5cf700f-8e08-48e1-8bfd-1c732dc1b807",
+      "createdAt": "2026-08-22T09:42:21.435Z",
+      "expiresAt": "2026-09-21T09:42:21.435Z",
+      "revoked": true
+    },
+    {
+      "id": "rt-02eb0d2a-0592-4f3c-9e39-813ebfea2228",
+      "userId": "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTQ0NzVjZTBiLWEzZTEtNDAzMy04YTdiLThiZTZiNzQ2MjhhZSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTE3NDEsImV4cCI6MTc4OTk4Mzc0MX0.-R1AAc-JDlniJROT5Ly3KTuJwILTjXpKw1Ne50k61R8",
+      "deviceId": "dev-e32a8491-0cd0-4449-93d6-defd73da14c5",
+      "createdAt": "2026-08-22T09:42:21.867Z",
+      "expiresAt": "2026-09-21T09:42:21.867Z",
+      "revoked": true
+    },
+    {
+      "id": "rt-bd19055f-da45-44cc-aa41-33f97c328b80",
+      "userId": "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTQwZTNhMGM1LWUyMzctNGMyNi05MDkzLTY0Zjg0ZDQwY2E3YyIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTc4MjEsImV4cCI6MTc4OTk4OTgyMX0.iA8WPvnOm9sMhArIF2Rr4EWOxioYgLuQuH8QY4YH3ew",
+      "deviceId": "dev-7c456740-1975-4faa-afb9-09bc25537222",
+      "createdAt": "2026-08-22T11:23:41.970Z",
+      "expiresAt": "2026-09-21T11:23:41.970Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-d0e30801-cc8d-4faa-8649-37ddf6350771",
+      "userId": "u-ff450478-346a-4e55-9502-6fad76315e1d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWZmNDUwNDc4LTM0NmEtNGU1NS05NTAyLTZmYWQ3NjMxNWUxZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTkyODAsImV4cCI6MTc4OTk5MTI4MH0.LJnMvaqrS-Yl5FBlYcgAumwPIyoq-KARfR3eK-RJCyc",
+      "deviceId": "dev-6ab892e6-11ba-4710-9739-b0f00fb9e170",
+      "createdAt": "2026-08-22T11:48:00.090Z",
+      "expiresAt": "2026-09-21T11:48:00.090Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-435c89a6-aba7-487b-a8d6-cedc419eb31a",
+      "userId": "u-ca406df9-c890-478f-a3f5-63a149c3902f",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWNhNDA2ZGY5LWM4OTAtNDc4Zi1hM2Y1LTYzYTE0OWMzOTAyZiIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODczOTk1MDUsImV4cCI6MTc4OTk5MTUwNX0.raYXtja1fEkJzgIM4mNu4pM3RRhPoboqXnYQz5vYmBo",
+      "deviceId": "dev-72d30e4c-83f6-41ee-8ef5-09eccd820da1",
+      "createdAt": "2026-08-22T11:51:45.432Z",
+      "expiresAt": "2026-09-21T11:51:45.432Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-96a5c50f-bc9e-4428-8946-39b39b3c4880",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTJjZTVlYmZlLTFlNTItNDQwYi1iZjUxLTdmM2FjN2ZhN2ViYSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MDg0NjgsImV4cCI6MTc5MDAwMDQ2OH0.jcppda6w6PckcQwvo2_ASavaaIVh4gIEH9w1ZdFF7W8",
+      "deviceId": "dev-b422ba03-f6a9-485c-9491-a7ee97371d05",
+      "createdAt": "2026-08-22T14:21:08.681Z",
+      "expiresAt": "2026-09-21T14:21:08.681Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-40b451aa-3d29-4552-88d5-d14b6eaf2be2",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWYzMTkwOTBjLTIwMDMtNDBmNS05YmU0LTdiOTBkMTA2MWYzZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MDg1MTgsImV4cCI6MTc5MDAwMDUxOH0.G5kW9R75EEWIugkpRzC8WuIfSqDdvTzsKV8iTK70urE",
+      "deviceId": "dev-850739b2-25fe-43c7-9f8c-a7b4a676922f",
+      "createdAt": "2026-08-22T14:21:58.977Z",
+      "expiresAt": "2026-09-21T14:21:58.977Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-173e8a7c-aa5a-4612-8ba3-7ffe59ccaaf8",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTJjZTVlYmZlLTFlNTItNDQwYi1iZjUxLTdmM2FjN2ZhN2ViYSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MDg2NDIsImV4cCI6MTc5MDAwMDY0Mn0.WrabXUxBUjrjOfqkvwBVV-st8U6BkQR7Vhc9JSe40m4",
+      "deviceId": "dev-d8c1c7cb-94f3-4663-b787-20367e8d347e",
+      "createdAt": "2026-08-22T14:24:02.951Z",
+      "expiresAt": "2026-09-21T14:24:02.951Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-ab13033c-95df-40e4-9760-8af8c3a8640b",
+      "userId": "u-1e461957-693c-407e-9b8d-d97f930345c2",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTFlNDYxOTU3LTY5M2MtNDA3ZS05YjhkLWQ5N2Y5MzAzNDVjMiIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MDk4NzMsImV4cCI6MTc5MDAwMTg3M30.QoSXQDsXL3zg_96vv9QU7SowFLC30yp8q9RSO9YDpfY",
+      "deviceId": "dev-f88f8810-2162-42e8-b5d0-cdfc619b5ba1",
+      "createdAt": "2026-08-22T14:44:33.547Z",
+      "expiresAt": "2026-09-21T14:44:33.547Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-94b12d3d-7f5d-4483-8956-009e7234424e",
+      "userId": "u-96db7e8d-2365-47e6-86bd-6d5b0ac4a8ba",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTk2ZGI3ZThkLTIzNjUtNDdlNi04NmJkLTZkNWIwYWM0YThiYSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTAxMzMsImV4cCI6MTc5MDAwMjEzM30.GBbwgVLO5PcvVsAyRXdSBc3bheW48SuDl4-AGsG1Vkw",
+      "deviceId": "dev-321d6188-55b1-4788-ae58-da86852d5324",
+      "createdAt": "2026-08-22T14:48:53.688Z",
+      "expiresAt": "2026-09-21T14:48:53.688Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-d35e9afd-934f-4b9d-aa2f-8d65faa3a563",
+      "userId": "u-3edd57c6-c4b8-49c7-b3bd-0b6df29ab91d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTNlZGQ1N2M2LWM0YjgtNDljNy1iM2JkLTBiNmRmMjlhYjkxZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTEyOTgsImV4cCI6MTc5MDAwMzI5OH0.VMtzpvRQs5IJ65h-wyObxZuHdEG3Y5cZB7OoFhSylO0",
+      "deviceId": "dev-f7351b64-36b1-4e12-afb1-e313aab35696",
+      "createdAt": "2026-08-22T15:08:18.451Z",
+      "expiresAt": "2026-09-21T15:08:18.451Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-5c986998-c32b-436e-90bb-846e21d329a0",
+      "userId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWRhZDgzZTM4LWZiNTgtNDUzNy1hODllLWQ2M2U1MjM3NGVlMyIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTE1NDQsImV4cCI6MTc5MDAwMzU0NH0.u_Q7MuDjVnFZELbgTR-vPjoX-4JOVOuDr0srQ5TiEKM",
+      "deviceId": "dev-4030be35-bb7d-4113-856d-ec889296f358",
+      "createdAt": "2026-08-22T15:12:24.655Z",
+      "expiresAt": "2026-09-21T15:12:24.655Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-cd3cf48f-d107-42e6-8b66-d80315fa6d05",
+      "userId": "u-5575930d-3e36-435c-9534-954c60239ef1",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTU1NzU5MzBkLTNlMzYtNDM1Yy05NTM0LTk1NGM2MDIzOWVmMSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTE1NDUsImV4cCI6MTc5MDAwMzU0NX0.824kIMDNyw82QapbQYMNe0Z0F_bx4HFznG0DJPZTA6g",
+      "deviceId": "dev-c66ed0c2-1e9a-4eac-a3e1-36c91b905b8a",
+      "createdAt": "2026-08-22T15:12:25.018Z",
+      "expiresAt": "2026-09-21T15:12:25.018Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-36081df5-e440-4f86-95d8-8926d535587a",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTJjZTVlYmZlLTFlNTItNDQwYi1iZjUxLTdmM2FjN2ZhN2ViYSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTE2NDEsImV4cCI6MTc5MDAwMzY0MX0.t2wXFTWLiOT71qLbwaC6QR2CPFFiouWc7k2OtHNDyP0",
+      "deviceId": "dev-6ae7e838-0b6a-4c0d-9a24-50e92f7695dd",
+      "createdAt": "2026-08-22T15:14:01.748Z",
+      "expiresAt": "2026-09-21T15:14:01.748Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-31b45800-8a74-4e07-911c-823d65b6b4ab",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWYzMTkwOTBjLTIwMDMtNDBmNS05YmU0LTdiOTBkMTA2MWYzZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTE3MjgsImV4cCI6MTc5MDAwMzcyOH0.finHvLQ5ZBfoCDe-iW3h18MtfWk80OQjBBYgB7xlxNg",
+      "deviceId": "dev-57a579a0-3cbb-4ac3-b6f0-6baa9e2e5e55",
+      "createdAt": "2026-08-22T15:15:28.468Z",
+      "expiresAt": "2026-09-21T15:15:28.468Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-3b559cb3-c0ec-40ba-9df8-7aa415b89264",
+      "userId": "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTcyNTZlZTJkLWNhN2MtNDg5MC04NGIyLTMyYWQ4N2E5MDljOCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTE3ODMsImV4cCI6MTc5MDAwMzc4M30.51EuBy_LTERd3ON6IH_8RjRghphwcg40w9mnl5j91aw",
+      "deviceId": "dev-d13e3d1c-cbe6-468d-b2c8-d41ea5200c57",
+      "createdAt": "2026-08-22T15:16:23.772Z",
+      "expiresAt": "2026-09-21T15:16:23.773Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-ff98c6d9-ab8d-4e58-b53f-deef923773b0",
+      "userId": "u-6b777bfc-ce17-4c12-aebd-c12d0acc2e1f",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTZiNzc3YmZjLWNlMTctNGMxMi1hZWJkLWMxMmQwYWNjMmUxZiIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTUyNTEsImV4cCI6MTc5MDAwNzI1MX0.d_eCBl_aAAJ9WNHN6GaJbsT2rqsH28EuVaDwOKR2EUQ",
+      "deviceId": "dev-b745fc40-a141-4f87-a16c-a20b3baa7ea3",
+      "createdAt": "2026-08-22T16:14:11.637Z",
+      "expiresAt": "2026-09-21T16:14:11.637Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-e7a467fa-7a77-4c05-a88b-23967312976c",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWYzMTkwOTBjLTIwMDMtNDBmNS05YmU0LTdiOTBkMTA2MWYzZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTUyOTksImV4cCI6MTc5MDAwNzI5OX0.b9zW28jEZZUMSy6QNKOR3LM-G01m-2UsXYAPdtUKV1E",
+      "deviceId": "dev-63f0a20a-c860-4a08-a7af-3a1c2f27c413",
+      "createdAt": "2026-08-22T16:14:59.734Z",
+      "expiresAt": "2026-09-21T16:14:59.734Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-3bf3248d-41ba-4111-a4c7-5d27d10a6efd",
+      "userId": "u-0aa6aadb-8d8f-47d4-90fe-4abe745c41c9",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTBhYTZhYWRiLThkOGYtNDdkNC05MGZlLTRhYmU3NDVjNDFjOSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTYzNTcsImV4cCI6MTc5MDAwODM1N30.AMKNj8yO4YoO33RA1PLjGT8jazEwIvseE2dq1q1Fv2o",
+      "deviceId": "dev-27cc8383-5b94-4f71-90e9-aa8b1263170c",
+      "createdAt": "2026-08-22T16:32:37.788Z",
+      "expiresAt": "2026-09-21T16:32:37.788Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-2fc6f2aa-c2fa-4a20-bc2f-3b99ad32efa2",
+      "userId": "u-2cfccf78-44e7-4241-a59d-4483f484b42d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTJjZmNjZjc4LTQ0ZTctNDI0MS1hNTlkLTQ0ODNmNDg0YjQyZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTY0NzMsImV4cCI6MTc5MDAwODQ3M30.H1vay0If27wegbEEpiLEb5R1PMMznyT743P4Y9PqNb8",
+      "deviceId": "dev-54b064d2-3861-412b-a867-659bbb81650d",
+      "createdAt": "2026-08-22T16:34:33.228Z",
+      "expiresAt": "2026-09-21T16:34:33.228Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-426f2403-5310-4c50-8171-ee96bbc49b6f",
+      "userId": "u-5e7dafb7-d509-4ffc-9886-14b103f5b1a6",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTVlN2RhZmI3LWQ1MDktNGZmYy05ODg2LTE0YjEwM2Y1YjFhNiIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTY1NDgsImV4cCI6MTc5MDAwODU0OH0.fsnejvCjVWkSPNpXtAO8UEQn3NcKTHAPRmqMrVlxi4k",
+      "deviceId": "dev-e7b6a5f4-bba1-4ef1-9c96-fe1c50eda1ec",
+      "createdAt": "2026-08-22T16:35:48.835Z",
+      "expiresAt": "2026-09-21T16:35:48.835Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-741f0687-85df-45ef-aeb1-199a6758400f",
+      "userId": "u-5057a3c8-40b5-446c-af49-beb94881f021",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTUwNTdhM2M4LTQwYjUtNDQ2Yy1hZjQ5LWJlYjk0ODgxZjAyMSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTY2NzMsImV4cCI6MTc5MDAwODY3M30.7f-vznrEsoQ6Uk9MKi3C0JkbyWMwk8BC0J8PDoEHgGs",
+      "deviceId": "dev-10573f71-b1b4-4490-a04c-2d920b575b13",
+      "createdAt": "2026-08-22T16:37:53.682Z",
+      "expiresAt": "2026-09-21T16:37:53.682Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-b0f48c72-7c2d-47f2-9d49-3f0f75e6d461",
+      "userId": "u-cee144cb-cd05-4564-9658-4785c5ce9681",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWNlZTE0NGNiLWNkMDUtNDU2NC05NjU4LTQ3ODVjNWNlOTY4MSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTY5MTcsImV4cCI6MTc5MDAwODkxN30.tjmP_susWEW02FLfa7tFVdlFeVCHsJ4aMx1ONMlvBSY",
+      "deviceId": "dev-7b524f1e-b016-4a6a-9165-3b4bbcf4973b",
+      "createdAt": "2026-08-22T16:41:57.976Z",
+      "expiresAt": "2026-09-21T16:41:57.976Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-58f9a252-108e-49cd-b2bc-eb168aa30b8c",
+      "userId": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTgyOWQxZTlhLWUzMzEtNGMzYy1hMjExLTRlN2MwMzRiOGI3ZiIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTY5MTgsImV4cCI6MTc5MDAwODkxOH0.U3D4LZvUpxIWHLpZSj5AnoBLy_AMwSrFqDDHqwE-jcs",
+      "deviceId": "dev-54d57008-b0ea-4a43-8ba2-52c103c8fad2",
+      "createdAt": "2026-08-22T16:41:58.142Z",
+      "expiresAt": "2026-09-21T16:41:58.142Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-59718a0a-a5aa-4404-adb3-a4836c2191dc",
+      "userId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWIxMmJiODQ2LTJlMDMtNDI3ZS05YzRiLWM1NWU3YjViOTY0ZSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTc0NTQsImV4cCI6MTc5MDAwOTQ1NH0.JY4lGuPuhPnhmCdhrMS19HW1xvnHAsQfFPyR3Q3FDAk",
+      "deviceId": "dev-5b662aab-96a4-446c-af01-01bb9fc87d75",
+      "createdAt": "2026-08-22T16:50:54.629Z",
+      "expiresAt": "2026-09-21T16:50:54.629Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-edf76389-36d9-47ef-943b-1a51e79bae1b",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWYzMTkwOTBjLTIwMDMtNDBmNS05YmU0LTdiOTBkMTA2MWYzZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTc3NTUsImV4cCI6MTc5MDAwOTc1NX0.pyjB7G6Zp9kjH25xQcn6sUQ5ayvHpdHOd3s_pKXsHyY",
+      "deviceId": "dev-e5d039ca-5c33-4c40-a939-4f8e3cddf5ee",
+      "createdAt": "2026-08-22T16:55:55.113Z",
+      "expiresAt": "2026-09-21T16:55:55.113Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-c405973c-b04e-4123-b77a-3adb06c104cc",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTJjZTVlYmZlLTFlNTItNDQwYi1iZjUxLTdmM2FjN2ZhN2ViYSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MTc3ODYsImV4cCI6MTc5MDAwOTc4Nn0.ONlR1WiLzWSC4FAdYTY7HS67a9z_LXlooWqUH29aazo",
+      "deviceId": "dev-9b4cb244-2932-48b5-b037-07a9d64068f8",
+      "createdAt": "2026-08-22T16:56:26.330Z",
+      "expiresAt": "2026-09-21T16:56:26.330Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-98e3d0d3-67c8-4379-8301-3616a20220d7",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTJjZTVlYmZlLTFlNTItNDQwYi1iZjUxLTdmM2FjN2ZhN2ViYSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjI3MzMsImV4cCI6MTc5MDAxNDczM30.4Ux_ajek6tqWoJTvL-7erxPkuA6N_-8WbtifMlk2sVQ",
+      "deviceId": "dev-9acd032a-1944-4db3-8a22-5cb487a48844",
+      "createdAt": "2026-08-22T18:18:53.568Z",
+      "expiresAt": "2026-09-21T18:18:53.568Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-1b4a7117-9b3f-4d2f-9cc8-c0f69a774a94",
+      "userId": "u-85789540-366d-4954-8d2c-214f4e28d9ad",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTg1Nzg5NTQwLTM2NmQtNDk1NC04ZDJjLTIxNGY0ZTI4ZDlhZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjI3ODMsImV4cCI6MTc5MDAxNDc4M30.gvvqDuAXYQssuqZ_UkYYxh5LTZDo--Rfh7zlyEMYNZA",
+      "deviceId": "dev-bd2fa99d-0736-48a2-8676-9c06760e80e5",
+      "createdAt": "2026-08-22T18:19:43.723Z",
+      "expiresAt": "2026-09-21T18:19:43.723Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-9caec01b-b1e7-49a6-98ca-02d1e1c129e6",
+      "userId": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTg0MzRmMGZlLTQ3NTAtNGQxYS1iNjA0LTI0ZDFlYTIzNmQ4OCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjI3ODQsImV4cCI6MTc5MDAxNDc4NH0.-8N8pWM9BilLrfu586HHFjmlIlopabyQPaF9Au70o7s",
+      "deviceId": "dev-51d27b53-3427-46b9-b689-f9dcd8bd1a46",
+      "createdAt": "2026-08-22T18:19:44.155Z",
+      "expiresAt": "2026-09-21T18:19:44.155Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-b0fdf078-6aab-42fe-93ae-fce5c1c04474",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWYzMTkwOTBjLTIwMDMtNDBmNS05YmU0LTdiOTBkMTA2MWYzZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjI4MjQsImV4cCI6MTc5MDAxNDgyNH0.VtF83yUr-Z6qSu-4j6NYWWfAB-tTLl2toYn76NYjLy8",
+      "deviceId": "dev-17a0de36-78f6-433a-9f30-32f655fcfb93",
+      "createdAt": "2026-08-22T18:20:24.498Z",
+      "expiresAt": "2026-09-21T18:20:24.498Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-2d004c62-6be9-4651-b538-fe9de1830495",
+      "userId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWIyNGI2NTc0LTFiZTgtNDEwMC05YjA1LTc2ODZlNWU3OGNkZiIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjMxNTksImV4cCI6MTc5MDAxNTE1OX0.HC8a3yWVxFVwjh0G0rWTwYWRLpIJNshVSiywMGR098U",
+      "deviceId": "dev-b60dbfbf-1837-443e-b6c0-c77e6ba4da76",
+      "createdAt": "2026-08-22T18:25:59.798Z",
+      "expiresAt": "2026-09-21T18:25:59.798Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-600987ab-85e8-473f-8a9a-e0a41a52a407",
+      "userId": "u-d79506dd-c28f-40fe-bf90-135749af2798",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWQ3OTUwNmRkLWMyOGYtNDBmZS1iZjkwLTEzNTc0OWFmMjc5OCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjM4MDksImV4cCI6MTc5MDAxNTgwOX0.n9DRK7b4SvckK-T8LzOb97iGTVRE_T1uOFeY5X2DTx4",
+      "deviceId": "dev-8b0ad356-8aaf-4d1c-8cbf-caaba6db5fa0",
+      "createdAt": "2026-08-22T18:36:49.730Z",
+      "expiresAt": "2026-09-21T18:36:49.730Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-b5ff73ef-4876-47ab-afa5-7a60f2e56808",
+      "userId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWQ5ZWVmNTdjLTJlMTgtNDYzMS05M2E1LWY5YTgyZTQ3MGUwZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjM5NTEsImV4cCI6MTc5MDAxNTk1MX0.xzs5ZMiJqmN1v7-zHvo5tjwVbYdObwPaB4bIoG8Y6Fk",
+      "deviceId": "dev-823bbd9e-8198-43aa-af3f-0a9b032d0f0d",
+      "createdAt": "2026-08-22T18:39:11.676Z",
+      "expiresAt": "2026-09-21T18:39:11.676Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-e4252a4a-245e-485b-b28d-5b997d6998e8",
+      "userId": "u-2839a0bc-876d-4363-97c5-148424f94eda",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTI4MzlhMGJjLTg3NmQtNDM2My05N2M1LTE0ODQyNGY5NGVkYSIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjQxNjIsImV4cCI6MTc5MDAxNjE2Mn0.AOsg324QYCCX5-KkmJC_fl-imkDBIIvJ0QsNLqSA4FM",
+      "deviceId": "dev-f6089d05-fb1e-446d-a0ee-8a307e26ceab",
+      "createdAt": "2026-08-22T18:42:42.297Z",
+      "expiresAt": "2026-09-21T18:42:42.297Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-baa283f1-7705-4446-81dd-896970852016",
+      "userId": "u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTRkMTdiN2Y3LTMxZjctNDYyYS1iOTg3LWRlOTA2N2NkMDJlYyIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjQxNjIsImV4cCI6MTc5MDAxNjE2Mn0.9qene2n7_K76luZd-XltmhkAkxzCUJhHgI-fx6bANZU",
+      "deviceId": "dev-ba73066b-bbe4-4fb6-b664-2ea0396e109a",
+      "createdAt": "2026-08-22T18:42:42.658Z",
+      "expiresAt": "2026-09-21T18:42:42.658Z",
+      "revoked": false
+    },
+    {
+      "id": "rt-c1bfb563-6131-45a7-824e-b4fac1d30343",
+      "userId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWQ5ZWVmNTdjLTJlMTgtNDYzMS05M2E1LWY5YTgyZTQ3MGUwZCIsInR5cGUiOiJyZWZyZXNoIiwiZGV2aWNlIjpudWxsLCJpYXQiOjE3ODc0MjQ3NzksImV4cCI6MTc5MDAxNjc3OX0.ihrQR2gm5TKtXwb9_ykw3HTNDTPZEXRJjbcd4-_70xQ",
+      "deviceId": "dev-a02827f2-0ed4-431b-b427-9af3d3aea81b",
+      "createdAt": "2026-08-22T18:52:59.866Z",
+      "expiresAt": "2026-09-21T18:52:59.866Z",
+      "revoked": false
+    }
+  ],
+  "resetTokens": [],
+  "devices": [
+    {
+      "id": "dev-0961a97a-d4bb-4e97-a508-017a00898f1e",
+      "userId": "u-8647c6cf-454f-4dd2-8cc5-483a3e17cfed",
+      "name": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.9168",
+      "ip": "::1",
+      "createdAt": "2026-08-21T14:48:38.019Z",
+      "lastActive": "2026-08-21T14:48:38.019Z"
+    },
+    {
+      "id": "dev-1ed9c01d-1909-4e0d-811a-cf2b393fb47f",
+      "userId": "u-8647c6cf-454f-4dd2-8cc5-483a3e17cfed",
+      "name": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.9168",
+      "ip": "::1",
+      "createdAt": "2026-08-21T14:49:25.745Z",
+      "lastActive": "2026-08-21T14:49:25.745Z"
+    },
+    {
+      "id": "dev-57da4e7e-487f-42e5-9771-bd022c413539",
+      "userId": "u-02588dc1-2411-47da-a796-295fef4e72ab",
+      "name": "node",
+      "ip": "::1",
+      "createdAt": "2026-08-22T09:04:48.516Z",
+      "lastActive": "2026-08-22T09:04:48.516Z"
+    },
+    {
+      "id": "dev-1bd01cca-e045-485d-991b-31471fcf3316",
+      "userId": "u-c37972cd-1c68-4690-96b8-86311f9fbbc7",
+      "name": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.9168",
+      "ip": "::1",
+      "createdAt": "2026-08-22T09:33:04.438Z",
+      "lastActive": "2026-08-22T09:33:04.438Z"
+    },
+    {
+      "id": "dev-1e42e648-2d97-4c9c-86b0-75a802604d9b",
+      "userId": "u-5fb48fec-8555-4b44-80b2-f02c9a26a7c0",
+      "name": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.9168",
+      "ip": "::1",
+      "createdAt": "2026-08-22T09:33:40.036Z",
+      "lastActive": "2026-08-22T09:33:40.036Z"
+    },
+    {
+      "id": "dev-177d08c0-7912-49e9-850a-b86344b8f8ba",
+      "userId": "u-ff68282b-a287-44ea-9546-e45b9908a7f1",
+      "name": "node",
+      "ip": "::1",
+      "createdAt": "2026-08-22T09:37:56.286Z",
+      "lastActive": "2026-08-22T09:37:56.286Z"
+    },
+    {
+      "id": "dev-7c456740-1975-4faa-afb9-09bc25537222",
+      "userId": "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c",
+      "name": "node",
+      "ip": "::1",
+      "createdAt": "2026-08-22T11:23:41.970Z",
+      "lastActive": "2026-08-22T11:23:41.970Z"
+    },
+    {
+      "id": "dev-6ab892e6-11ba-4710-9739-b0f00fb9e170",
+      "userId": "u-ff450478-346a-4e55-9502-6fad76315e1d",
+      "name": "node",
+      "ip": "::1",
+      "createdAt": "2026-08-22T11:48:00.090Z",
+      "lastActive": "2026-08-22T11:48:00.090Z"
+    },
+    {
+      "id": "dev-72d30e4c-83f6-41ee-8ef5-09eccd820da1",
+      "userId": "u-ca406df9-c890-478f-a3f5-63a149c3902f",
+      "name": "node",
+      "ip": "::1",
+      "createdAt": "2026-08-22T11:51:45.432Z",
+      "lastActive": "2026-08-22T11:51:45.432Z"
+    },
+    {
+      "id": "dev-b422ba03-f6a9-485c-9491-a7ee97371d05",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0",
+      "ip": "::ffff:127.0.0.1",
+      "createdAt": "2026-08-22T14:21:08.681Z",
+      "lastActive": "2026-08-22T14:21:08.681Z"
+    },
+    {
+      "id": "dev-d8c1c7cb-94f3-4663-b787-20367e8d347e",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.",
+      "ip": "::1",
+      "createdAt": "2026-08-22T14:24:02.951Z",
+      "lastActive": "2026-08-22T14:24:02.951Z"
+    },
+    {
+      "id": "dev-f88f8810-2162-42e8-b5d0-cdfc619b5ba1",
+      "userId": "u-1e461957-693c-407e-9b8d-d97f930345c2",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T14:44:33.547Z",
+      "lastActive": "2026-08-22T14:44:33.547Z"
+    },
+    {
+      "id": "dev-321d6188-55b1-4788-ae58-da86852d5324",
+      "userId": "u-96db7e8d-2365-47e6-86bd-6d5b0ac4a8ba",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T14:48:53.688Z",
+      "lastActive": "2026-08-22T14:48:53.688Z"
+    },
+    {
+      "id": "dev-f7351b64-36b1-4e12-afb1-e313aab35696",
+      "userId": "u-3edd57c6-c4b8-49c7-b3bd-0b6df29ab91d",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T15:08:18.451Z",
+      "lastActive": "2026-08-22T15:08:18.451Z"
+    },
+    {
+      "id": "dev-4030be35-bb7d-4113-856d-ec889296f358",
+      "userId": "u-dad83e38-fb58-4537-a89e-d63e52374ee3",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T15:12:24.655Z",
+      "lastActive": "2026-08-22T15:12:24.655Z"
+    },
+    {
+      "id": "dev-c66ed0c2-1e9a-4eac-a3e1-36c91b905b8a",
+      "userId": "u-5575930d-3e36-435c-9534-954c60239ef1",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T15:12:25.018Z",
+      "lastActive": "2026-08-22T15:12:25.018Z"
+    },
+    {
+      "id": "dev-6ae7e838-0b6a-4c0d-9a24-50e92f7695dd",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0",
+      "ip": "::ffff:127.0.0.1",
+      "createdAt": "2026-08-22T15:14:01.748Z",
+      "lastActive": "2026-08-22T15:14:01.748Z"
+    },
+    {
+      "id": "dev-d13e3d1c-cbe6-468d-b2c8-d41ea5200c57",
+      "userId": "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.",
+      "ip": "::1",
+      "createdAt": "2026-08-22T15:16:23.772Z",
+      "lastActive": "2026-08-22T15:16:23.772Z"
+    },
+    {
+      "id": "dev-b745fc40-a141-4f87-a16c-a20b3baa7ea3",
+      "userId": "u-6b777bfc-ce17-4c12-aebd-c12d0acc2e1f",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:14:11.637Z",
+      "lastActive": "2026-08-22T16:14:11.637Z"
+    },
+    {
+      "id": "dev-27cc8383-5b94-4f71-90e9-aa8b1263170c",
+      "userId": "u-0aa6aadb-8d8f-47d4-90fe-4abe745c41c9",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:32:37.788Z",
+      "lastActive": "2026-08-22T16:32:37.788Z"
+    },
+    {
+      "id": "dev-54b064d2-3861-412b-a867-659bbb81650d",
+      "userId": "u-2cfccf78-44e7-4241-a59d-4483f484b42d",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:34:33.228Z",
+      "lastActive": "2026-08-22T16:34:33.228Z"
+    },
+    {
+      "id": "dev-e7b6a5f4-bba1-4ef1-9c96-fe1c50eda1ec",
+      "userId": "u-5e7dafb7-d509-4ffc-9886-14b103f5b1a6",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:35:48.835Z",
+      "lastActive": "2026-08-22T16:35:48.835Z"
+    },
+    {
+      "id": "dev-10573f71-b1b4-4490-a04c-2d920b575b13",
+      "userId": "u-5057a3c8-40b5-446c-af49-beb94881f021",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:37:53.682Z",
+      "lastActive": "2026-08-22T16:37:53.682Z"
+    },
+    {
+      "id": "dev-7b524f1e-b016-4a6a-9165-3b4bbcf4973b",
+      "userId": "u-cee144cb-cd05-4564-9658-4785c5ce9681",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:41:57.976Z",
+      "lastActive": "2026-08-22T16:41:57.976Z"
+    },
+    {
+      "id": "dev-54d57008-b0ea-4a43-8ba2-52c103c8fad2",
+      "userId": "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:41:58.142Z",
+      "lastActive": "2026-08-22T16:41:58.142Z"
+    },
+    {
+      "id": "dev-5b662aab-96a4-446c-af01-01bb9fc87d75",
+      "userId": "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.134.0 Chrome/148.0.7778.280 Elec",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:50:54.629Z",
+      "lastActive": "2026-08-22T16:50:54.629Z"
+    },
+    {
+      "id": "dev-9b4cb244-2932-48b5-b037-07a9d64068f8",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.",
+      "ip": "::1",
+      "createdAt": "2026-08-22T16:56:26.330Z",
+      "lastActive": "2026-08-22T16:56:26.330Z"
+    },
+    {
+      "id": "dev-9acd032a-1944-4db3-8a22-5cb487a48844",
+      "userId": "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 Edg/151.",
+      "ip": "::1",
+      "createdAt": "2026-08-22T18:18:53.567Z",
+      "lastActive": "2026-08-22T18:18:53.567Z"
+    },
+    {
+      "id": "dev-bd2fa99d-0736-48a2-8676-9c06760e80e5",
+      "userId": "u-85789540-366d-4954-8d2c-214f4e28d9ad",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T18:19:43.722Z",
+      "lastActive": "2026-08-22T18:19:43.722Z"
+    },
+    {
+      "id": "dev-51d27b53-3427-46b9-b689-f9dcd8bd1a46",
+      "userId": "u-8434f0fe-4750-4d1a-b604-24d1ea236d88",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T18:19:44.155Z",
+      "lastActive": "2026-08-22T18:19:44.155Z"
+    },
+    {
+      "id": "dev-17a0de36-78f6-433a-9f30-32f655fcfb93",
+      "userId": "u-f319090c-2003-40f5-9be4-7b90d1061f3d",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:154.0) Gecko/20100101 Firefox/154.0",
+      "ip": "::ffff:127.0.0.1",
+      "createdAt": "2026-08-22T18:20:24.498Z",
+      "lastActive": "2026-08-22T18:20:24.498Z"
+    },
+    {
+      "id": "dev-b60dbfbf-1837-443e-b6c0-c77e6ba4da76",
+      "userId": "u-b24b6574-1be8-4100-9b05-7686e5e78cdf",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.134.0 Chrome/148.0.7778.280 Elec",
+      "ip": "::1",
+      "createdAt": "2026-08-22T18:25:59.798Z",
+      "lastActive": "2026-08-22T18:25:59.798Z"
+    },
+    {
+      "id": "dev-823bbd9e-8198-43aa-af3f-0a9b032d0f0d",
+      "userId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.134.0 Chrome/148.0.7778.280 Elec",
+      "ip": "::1",
+      "createdAt": "2026-08-22T18:39:11.676Z",
+      "lastActive": "2026-08-22T18:39:11.676Z"
+    },
+    {
+      "id": "dev-f6089d05-fb1e-446d-a0ee-8a307e26ceab",
+      "userId": "u-2839a0bc-876d-4363-97c5-148424f94eda",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T18:42:42.296Z",
+      "lastActive": "2026-08-22T18:42:42.297Z"
+    },
+    {
+      "id": "dev-ba73066b-bbe4-4fb6-b664-2ea0396e109a",
+      "userId": "u-4d17b7f7-31f7-462a-b987-de9067cd02ec",
+      "name": "Unknown device",
+      "ip": "::1",
+      "createdAt": "2026-08-22T18:42:42.658Z",
+      "lastActive": "2026-08-22T18:42:42.658Z"
+    },
+    {
+      "id": "dev-a02827f2-0ed4-431b-b427-9af3d3aea81b",
+      "userId": "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d",
+      "name": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.134.0 Chrome/148.0.7778.280 Elec",
+      "ip": "::1",
+      "createdAt": "2026-08-22T18:52:59.866Z",
+      "lastActive": "2026-08-22T18:52:59.866Z"
+    }
+  ],
+  "settings": {
+    "u-8647c6cf-454f-4dd2-8cc5-483a3e17cfed": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-7f9b192e-22ca-4b31-b65e-9687171bd115": {
+      "notifyMessages": false,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "dark"
+    },
+    "u-02588dc1-2411-47da-a796-295fef4e72ab": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-17a8499a-e52b-4df3-8864-080f261c4e64": {
+      "notifyMessages": false,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "dark"
+    },
+    "u-82b5264b-6096-4cce-8ad4-ddfcdcbef978": {
+      "notifyMessages": false,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "dark"
+    },
+    "u-c37972cd-1c68-4690-96b8-86311f9fbbc7": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-5fb48fec-8555-4b44-80b2-f02c9a26a7c0": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-ff68282b-a287-44ea-9546-e45b9908a7f1": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-4475ce0b-a3e1-4033-8a7b-8be6b74628ae": {
+      "notifyMessages": false,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "dark"
+    },
+    "u-40e3a0c5-e237-4c26-9093-64f84d40ca7c": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-ff450478-346a-4e55-9502-6fad76315e1d": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-ca406df9-c890-478f-a3f5-63a149c3902f": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-2ce5ebfe-1e52-440b-bf51-7f3ac7fa7eba": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-f319090c-2003-40f5-9be4-7b90d1061f3d": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-1e461957-693c-407e-9b8d-d97f930345c2": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-96db7e8d-2365-47e6-86bd-6d5b0ac4a8ba": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-3edd57c6-c4b8-49c7-b3bd-0b6df29ab91d": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-dad83e38-fb58-4537-a89e-d63e52374ee3": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-5575930d-3e36-435c-9534-954c60239ef1": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-7256ee2d-ca7c-4890-84b2-32ad87a909c8": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-6b777bfc-ce17-4c12-aebd-c12d0acc2e1f": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-0aa6aadb-8d8f-47d4-90fe-4abe745c41c9": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-2cfccf78-44e7-4241-a59d-4483f484b42d": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-5e7dafb7-d509-4ffc-9886-14b103f5b1a6": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-5057a3c8-40b5-446c-af49-beb94881f021": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-cee144cb-cd05-4564-9658-4785c5ce9681": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-829d1e9a-e331-4c3c-a211-4e7c034b8b7f": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-b12bb846-2e03-427e-9c4b-c55e7b5b964e": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-85789540-366d-4954-8d2c-214f4e28d9ad": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-8434f0fe-4750-4d1a-b604-24d1ea236d88": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-b24b6574-1be8-4100-9b05-7686e5e78cdf": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-d79506dd-c28f-40fe-bf90-135749af2798": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-d9eef57c-2e18-4631-93a5-f9a82e470e0d": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-2839a0bc-876d-4363-97c5-148424f94eda": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    },
+    "u-4d17b7f7-31f7-462a-b987-de9067cd02ec": {
+      "notifyMessages": true,
+      "notifyFriends": true,
+      "notifyGroups": true,
+      "readReceipts": true,
+      "darkMode": "system"
+    }
+  },
+  "presence": {}
+}
